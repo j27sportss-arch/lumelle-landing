@@ -4,8 +4,38 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
-  <meta name="description" content="Lumelle — Caneta Depiladora LED recarregável USB para buço, sobrancelha, queixo e bochechas. De R$ 111,55 por R$ 97,00, ou 12x de R$ 10,00 no cartão. Também disponível no Pix, com garantia de 7 dias." />
+  <meta name="description" content="Lumelle — Caneta Depiladora LED recarregável USB para buço, sobrancelha, queixo e bochechas. De R$ 134,55 por R$ 117,00 com frete grátis, ou 12x de R$ 12,08 no cartão. Também disponível no Pix, com garantia de 7 dias." />
   <link rel="icon" href="data:," />
+  <link rel="preload" as="image" href="assets/a5.txt" fetchpriority="high" />
+  <!--
+    ============================================================
+    PIXEL DA META — INSTALADO (conjunto de dados "lumelle")
+    A página dispara sozinha: PageView ao abrir, ViewContent
+    quando a cliente chega na oferta e InitiateCheckout ao tocar
+    em qualquer botão de compra.
+    ============================================================
+  -->
+  <script>
+    var META_PIXEL_ID = "1470171385328044"; /* conjunto de dados "lumelle" */
+    (function () {
+      if (!META_PIXEL_ID) return;
+      var n = window.fbq = function () {
+        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+      };
+      if (!window._fbq) window._fbq = n;
+      n.push = n; n.loaded = true; n.version = "2.0"; n.queue = [];
+      var t = document.createElement("script");
+      t.async = true;
+      t.src = "https://connect.facebook.net/en_US/fbevents.js";
+      var first = document.getElementsByTagName("script")[0];
+      first.parentNode.insertBefore(t, first);
+      fbq("init", META_PIXEL_ID);
+      fbq("track", "PageView");
+    })();
+    window.lumelleTrack = function (eventName, params) {
+      if (window.fbq) fbq("track", eventName, params || {});
+    };
+  </script>
   <title>Lumelle — Caneta Depiladora LED | Buço e sobrancelha sem pinça ou cera</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -168,6 +198,11 @@
     .old-price{color:#9a7a83;text-decoration:line-through;font-weight:800}
     .big-price{font-family:"Marcellus",serif;font-size:2.55rem;line-height:1;color:var(--wine)}
     .price-note{font-size:.9rem;color:var(--muted);font-weight:700}
+    .price-total{
+      display:inline-flex;align-items:center;gap:6px;margin-top:11px;padding:8px 15px;
+      border-radius:999px;background:#e8f3ea;color:var(--green);font-weight:850;font-size:.93rem
+    }
+    .price-total strong{font-weight:950}
     .btn{
       display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;
       padding:0 28px;border:0;border-radius:999px;cursor:pointer;text-decoration:none;
@@ -398,8 +433,8 @@
     }
     .countdown-title .icon{width:20px;height:20px}
     .countdown-grid{
-      display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
-      max-width:560px;margin:18px auto 0
+      display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+      max-width:480px;margin:18px auto 0
     }
     .countdown-unit{
       padding:14px 6px 11px;border-radius:20px;
@@ -641,7 +676,7 @@
     </defs>
   </svg>
 
-  <div class="topbar">🎁 Campanha de Natal até <span>20/12</span> · De R$ 111,55 por R$ 97,00 · Pix ou cartão</div>
+  <div class="topbar">🎁 Só hoje: de R$ 134,55 por <span>R$ 117,00</span> com <span>FRETE GRÁTIS</span> · Pix ou cartão</div>
 
   <header>
     <div class="wrap header-inner">
@@ -673,7 +708,7 @@
             </div>
             <div class="pen3d-stage" id="penStage" tabindex="0" role="application"
                  aria-label="Modelo 3D interativo da Lumelle, caneta depiladora LED. Arraste para os lados para girar e ver todos os detalhes.">
-              <img class="pen3d-fallback" src="assets/a1.txt" alt="Lumelle, caneta depiladora LED branca com detalhes rose gold, tampa, cabo USB e escovinha de limpeza">
+              <img class="pen3d-fallback" src="assets/a1.txt" loading="lazy" decoding="async" alt="Lumelle, caneta depiladora LED branca com detalhes rose gold, tampa, cabo USB e escovinha de limpeza">
             </div>
             <div class="pen3d-hint"><svg class="icon"><use href="#i-rotate"/></svg> Arraste pra girar e veja cada detalhe</div>
             <p class="pen3d-detail" id="penDetail" aria-live="polite">Ela gira sozinha pra você conferir o acabamento. Toque num detalhe abaixo ou arraste com o dedo.</p>
@@ -694,7 +729,7 @@
             </div>
             <div class="video-frame" id="proofFrame">
               <video id="proofVideo" src="assets/a2.txt" poster="assets/a3.txt"
-                     autoplay muted loop playsinline preload="metadata"
+                     muted loop playsinline preload="none"
                      aria-label="Vídeo de depoimento real de cliente usando a Lumelle, caneta depiladora LED"></video>
               <button class="sound-btn" type="button" data-sound-btn="proofVideo" aria-pressed="false">
                 <svg class="icon"><use href="#i-volume-off"/></svg> <span>Ativar som</span>
@@ -711,16 +746,17 @@
           <div class="hero-offer">
             <div>
               <div class="price-label">1 Lumelle — Caneta Depiladora LED</div>
-              <div>De <span class="old-price">R$ 111,55</span> por</div>
-              <div class="big-price">R$ 97,00</div>
-              <div class="price-note">ou 12x de R$ 10,00 no cartão · Também disponível no Pix</div>
+              <div>De <span class="old-price">R$ 134,55</span> por</div>
+              <div class="big-price">R$ 117,00</div>
+              <div class="price-note">ou 12x de R$ 12,08 no cartão · Também disponível no Pix</div>
+              <div class="price-total"><svg class="icon" style="width:18px;height:18px"><use href="#i-truck"/></svg> <strong>Frete grátis</strong> · entrega em 3 a 6 dias úteis</div>
             </div>
             <a class="btn" href="https://pay.kaiross.com.br/Ucu8Fbd9BBAJ">Quero aproveitar <svg class="icon"><use href="#i-arrow"/></svg></a>
           </div>
 
           <div class="microtrust">
             <span><svg class="icon"><use href="#i-card"/></svg> Pix ou cartão</span>
-            <span><svg class="icon"><use href="#i-truck"/></svg> Frete fixo de R$ 19,90</span>
+            <span><svg class="icon"><use href="#i-truck"/></svg> <strong>Frete grátis</strong></span>
             <span><svg class="icon"><use href="#i-shield"/></svg> Garantia de 7 dias</span>
           </div>
         </div>
@@ -753,8 +789,8 @@
 
     <div class="trust-strip">
       <div class="wrap trust-grid">
-        <div class="trust-item"><svg class="icon"><use href="#i-truck"/></svg><div><strong>Frete fixo de R$ 19,90</strong><span>Calculado no checkout pelo CEP · entrega em 3 a 6 dias úteis</span></div></div>
-        <div class="trust-item"><svg class="icon"><use href="#i-card"/></svg><div><strong>Pix ou cartão</strong><span>12x de R$ 10,00 no cartão</span></div></div>
+        <div class="trust-item"><svg class="icon"><use href="#i-truck"/></svg><div><strong>Frete grátis</strong><span>Entrega em 3 a 6 dias úteis</span></div></div>
+        <div class="trust-item"><svg class="icon"><use href="#i-card"/></svg><div><strong>Pix ou cartão</strong><span>12x de R$ 12,08 no cartão</span></div></div>
         <div class="trust-item"><svg class="icon"><use href="#i-shield"/></svg><div><strong>7 dias de garantia</strong><span>Compra com mais tranquilidade</span></div></div>
         <div class="trust-item"><svg class="icon"><use href="#i-bag"/></svg><div><strong>Cabe na bolsa</strong><span>Formato compacto de caneta</span></div></div>
       </div>
@@ -903,7 +939,7 @@
       <div class="wrap box-grid">
         <div class="box-video-wrap reveal">
           <video class="box-img" id="boxVideo" src="assets/a7.txt" poster="assets/a8.txt"
-                 autoplay muted loop playsinline preload="auto"
+                 muted loop playsinline preload="none"
                  aria-label="Vídeo real da Lumelle, caneta depiladora LED branca com detalhes rose gold, segurada na mão"></video>
           <span class="box-video-tag">A Lumelle na mão, de perto</span>
           <button class="sound-btn sound-btn-right" type="button" data-sound-btn="boxVideo" aria-pressed="false">
@@ -1046,7 +1082,7 @@
           </article>
           <article class="review-card" hidden data-review-extra>
             <div class="review-media review-media-video">
-              <video data-review-video data-src="assets/a17a.txt+assets/a17b.txt" poster="assets/a18.txt"
+              <video data-review-video data-src="assets/a17.txt" poster="assets/a18.txt"
                      muted loop playsinline preload="none" width="540" height="960"
                      aria-label="Vídeo enviado na avaliação de Aline mostrando a caneta depiladora LED"></video>
               <span class="review-video-badge" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
@@ -1246,22 +1282,21 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div class="kicker">Oferta de Natal</div>
-          <h2>Sua Lumelle por R$ 97,00.</h2>
+          <h2>Sua Lumelle por R$ 117,00, com frete grátis.</h2>
           <p>Uma Lumelle — Caneta Depiladora LED para incluir na sua rotina ou presentear alguém especial.</p>
         </div>
 
-        <div class="countdown reveal" role="timer" aria-label="Tempo restante da campanha de Natal">
-          <div class="countdown-title"><svg class="icon"><use href="#i-clock"/></svg> A campanha de Natal termina em</div>
+        <div class="countdown reveal" role="timer" aria-label="Tempo restante da oferta de hoje">
+          <div class="countdown-title"><svg class="icon"><use href="#i-clock"/></svg> A oferta de hoje termina em</div>
           <div class="countdown-grid" aria-hidden="true">
-            <div class="countdown-unit"><span class="countdown-num" id="cd-days">--</span><span class="countdown-label">Dias</span></div>
             <div class="countdown-unit"><span class="countdown-num" id="cd-hours">--</span><span class="countdown-label">Horas</span></div>
             <div class="countdown-unit"><span class="countdown-num" id="cd-minutes">--</span><span class="countdown-label">Minutos</span></div>
             <div class="countdown-unit"><span class="countdown-num" id="cd-seconds">--</span><span class="countdown-label">Segundos</span></div>
           </div>
-          <div class="countdown-note" id="countdown-note">Condições válidas até 20/12/2026, enquanto durar a campanha.</div>
+          <div class="countdown-note" id="countdown-note">Condições válidas só hoje, enquanto durar a campanha.</div>
         </div>
 
-        <article class="offer-card reveal" aria-label="Oferta: 1 Lumelle de R$ 111,55 por R$ 97,00">
+        <article class="offer-card reveal" aria-label="Oferta: 1 Lumelle de R$ 134,55 por R$ 117,00 com frete grátis">
           <figure class="offer-card-media">
             <img src="assets/a33.txt" width="1240" height="900" loading="lazy" decoding="async"
                  alt="Lumelle, caneta depiladora LED branca com ponta rose gold, ao lado da tampa protetora e do cabo USB sobre tecido acetinado">
@@ -1270,19 +1305,19 @@
           </figure>
           <div class="offer-card-body">
             <div class="offer-card-label">1 Lumelle — Caneta Depiladora LED</div>
-            <div class="offer-card-old">De <s>R$ 111,55</s> por</div>
-            <div class="offer-card-price">R$ 97,00</div>
-            <div class="offer-card-install">ou 12x de R$ 10,00 no cartão</div>
-            <div class="offer-card-pix">Também disponível no Pix. Frete fixo de R$ 19,90 calculado no checkout pelo CEP — total de R$ 116,90.</div>
+            <div class="offer-card-old">De <s>R$ 134,55</s> por</div>
+            <div class="offer-card-price">R$ 117,00</div>
+            <div class="offer-card-install">ou 12x de R$ 12,08 no cartão</div>
+            <div class="offer-card-pix">Também disponível no Pix, com <strong style="color:var(--green)">frete grátis</strong> — entrega em 3 a 6 dias úteis.</div>
             <button class="btn" type="button" data-buy>Comprar agora <svg class="icon"><use href="#i-arrow"/></svg></button>
             <p class="offer-color-note">Cor sortida: a cor é enviada de forma sortida, conforme o checkout.</p>
           </div>
         </article>
 
         <div class="offer-assurance reveal">
-          <div><svg class="icon"><use href="#i-card"/></svg><strong>Pix ou cartão</strong><span>12x de R$ 10,00 no cartão</span></div>
+          <div><svg class="icon"><use href="#i-card"/></svg><strong>Pix ou cartão</strong><span>12x de R$ 12,08 no cartão</span></div>
           <div><svg class="icon"><use href="#i-shield"/></svg><strong>7 dias de garantia</strong><span>Não ficou satisfeita? Solicite a devolução em até 7 dias, conforme as regras do checkout.</span></div>
-          <div><svg class="icon"><use href="#i-truck"/></svg><strong>Frete fixo de R$ 19,90</strong><span>Calculado no checkout pelo CEP · entrega em 3 a 6 dias úteis após o pagamento</span></div>
+          <div><svg class="icon"><use href="#i-truck"/></svg><strong>Frete grátis</strong><span>Entrega em 3 a 6 dias úteis após o pagamento</span></div>
         </div>
       </div>
     </section>
@@ -1300,8 +1335,8 @@
           <div class="payment-row">
             <span class="payment-pill">Pix</span>
             <span class="payment-pill">Cartão de crédito</span>
-            <span class="payment-pill">12x de R$ 10,00 no cartão</span>
-            <span class="payment-pill">Frete fixo de R$ 19,90</span>
+            <span class="payment-pill">12x de R$ 12,08 no cartão</span>
+            <span class="payment-pill">Frete grátis</span>
           </div>
         </div>
       </div>
@@ -1332,11 +1367,11 @@
           </details>
           <details>
             <summary>Como funciona o frete? <span class="plus">+</span></summary>
-            <p>O frete é fixo, de R$ 19,90, calculado no checkout pelo CEP. Com a Lumelle por R$ 97,00, o total fica R$ 116,90. A entrega é em 3 a 6 dias úteis após o pagamento, e o rastreio é enviado após a postagem.</p>
+            <p>O frete é grátis: você paga só os R$ 117,00 da Lumelle, sem nada a mais de entrega. A entrega é em 3 a 6 dias úteis após o pagamento, e o rastreio é enviado após a postagem.</p>
           </details>
           <details>
             <summary>Quais são as formas de pagamento? <span class="plus">+</span></summary>
-            <p>Você pode pagar via Pix ou cartão de crédito no checkout. No cartão, a Lumelle sai em 12x de R$ 10,00, conforme as condições da operadora.</p>
+            <p>Você pode pagar via Pix ou cartão de crédito no checkout. No cartão, a Lumelle sai em 12x de R$ 12,08, conforme as condições da operadora.</p>
           </details>
           <details>
             <summary>E se eu não gostar da Lumelle? <span class="plus">+</span></summary>
@@ -1353,7 +1388,7 @@
           <div class="kicker">Natal e Ano Novo</div>
           <h2>Um presente útil, bonito e fácil de acertar.</h2>
           <p>Para sua mãe, irmã, amiga — ou para você mesma. A Lumelle resolve o retoque em casa, sem precisar enfrentar shopping lotado.</p>
-          <p><strong style="color:#ffd9a8">De R$ 111,55 por R$ 97,00</strong>, ou 12x de R$ 10,00 no cartão. Também disponível no Pix, com garantia de 7 dias.</p>
+          <p><strong style="color:#ffd9a8">De R$ 134,55 por R$ 117,00 com frete grátis</strong>, ou 12x de R$ 12,08 no cartão. Também disponível no Pix, com garantia de 7 dias.</p>
           <a class="btn" href="https://pay.kaiross.com.br/Ucu8Fbd9BBAJ">Garantir minha Lumelle <svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
@@ -1364,14 +1399,14 @@
     <div class="wrap">
       <strong>Lumelle — Caneta Depiladora LED</strong><br>
       Imagens ilustrativas do produto. A experiência de uso pode variar; siga sempre o manual do fabricante.<br>
-      Oferta de Natal válida até 20/12/2026 ou enquanto durar a campanha.
+      Oferta válida só hoje ou enquanto durar a campanha.
     </div>
   </footer>
 
   <div class="sticky-buy" id="stickyBuyBar" aria-label="Compra rápida">
     <div class="sticky-price">
-      <strong>R$ 97,00</strong>
-      <small>12x de R$ 10,00</small>
+      <strong>R$ 117,00</strong>
+      <small>frete grátis · Pix ou cartão</small>
     </div>
     <button class="btn" type="button" id="stickyBuy">Comprar agora <svg class="icon"><use href="#i-arrow"/></svg></button>
   </div>
@@ -1382,7 +1417,7 @@
       <div class="modal-icon"><svg class="icon" style="width:32px;height:32px"><use href="#i-card"/></svg></div>
       <h2 id="modalTitle">Checkout pendente de conexão</h2>
       <p>Para concluir a compra, o link do checkout precisa ser inserido na configuração editável desta página.</p>
-      <div class="modal-summary" id="modalSummary">1 Lumelle — R$ 97,00 ou 12x de R$ 10,00 no cartão</div>
+      <div class="modal-summary" id="modalSummary">1 Lumelle — R$ 117,00 com frete grátis ou 12x de R$ 12,08 no cartão</div>
       <button class="btn" type="button" id="modalOk">Entendi</button>
     </div>
   </div>
@@ -1396,6 +1431,7 @@
     </figure>
   </div>
 
+  <script>
   <script>
 /* Assets externos (videos/imagens) carregados sob demanda */
 (function(){
@@ -1411,9 +1447,18 @@
     }
     return cache[path];
   };
+  function loadImg(el){ window.__assetUrl(el.getAttribute('src')).then(function(u){el.src=u;}); }
+  var lazyImgs=[];
   document.querySelectorAll('img[src^="assets/"]').forEach(function(el){
-    window.__assetUrl(el.getAttribute('src')).then(function(u){el.src=u;});
+    if(el.getAttribute('loading')==='lazy' && 'IntersectionObserver' in window) lazyImgs.push(el);
+    else loadImg(el);
   });
+  if(lazyImgs.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ loadImg(e.target); io.unobserve(e.target); } });
+    },{rootMargin:'500px 0px'});
+    lazyImgs.forEach(function(el){ io.observe(el); });
+  }
   document.querySelectorAll('video[src^="assets/"]').forEach(function(el){
     window.__assetUrl(el.getAttribute('src')).then(function(u){
       el.src=u; el.load();
@@ -1424,7 +1469,7 @@
     window.__assetUrl(el.getAttribute('poster')).then(function(u){el.poster=u;});
   });
 })();
-</script>
+  </script>
   <script>
     /* ===== Caneta 3D interativa: gira sozinha, arrasta com o dedo, liga com LED + som ===== */
     (function () {
@@ -1531,7 +1576,7 @@
       if ("IntersectionObserver" in window) {
         var loadObserver = new IntersectionObserver(function (entries) {
           if (entries[0].isIntersecting) { loadPen(); loadObserver.disconnect(); }
-        }, { rootMargin: "700px 0px" });
+        }, { rootMargin: "300px 0px" });
         loadObserver.observe(card);
       } else {
         setTimeout(loadPen, 600);
@@ -1905,6 +1950,32 @@
     document.querySelectorAll("[data-buy]").forEach(function(button) {
       button.addEventListener("click", openCheckout);
     });
+
+    /* Pixel da Meta (só dispara depois que o ID for colado no topo da página):
+       InitiateCheckout em qualquer botão de compra, ViewContent ao chegar na oferta. */
+    document.querySelectorAll('[data-buy], #stickyBuy, a[href*="pay.kaiross.com.br"]').forEach(function(el) {
+      el.addEventListener("click", function() {
+        if (window.lumelleTrack) lumelleTrack("InitiateCheckout", {
+          value: 117.00, currency: "BRL",
+          content_name: "Lumelle — Caneta Depiladora LED", content_type: "product"
+        });
+      }, true);
+    });
+    if ("IntersectionObserver" in window) {
+      var offerSection = document.getElementById("oferta");
+      if (offerSection) {
+        var offerObserver = new IntersectionObserver(function(entries) {
+          if (entries[0].isIntersecting) {
+            if (window.lumelleTrack) lumelleTrack("ViewContent", {
+              value: 117.00, currency: "BRL",
+              content_name: "Lumelle — Caneta Depiladora LED", content_type: "product"
+            });
+            offerObserver.disconnect();
+          }
+        }, { threshold: 0.25 });
+        offerObserver.observe(offerSection);
+      }
+    }
     document.getElementById("stickyBuy").addEventListener("click", openCheckout);
 
     var stickyBuyBar = document.getElementById("stickyBuyBar");
@@ -1920,22 +1991,16 @@
     modal.addEventListener("click", function(event) { if (event.target === modal) closeModal(); });
     document.addEventListener("keydown", function(event) { if (event.key === "Escape") closeModal(); });
 
-    var cdDays = document.getElementById("cd-days");
+    /* Urgência do dia: a contagem zera à meia-noite e recomeça no dia seguinte. */
     var cdHours = document.getElementById("cd-hours");
     var cdMinutes = document.getElementById("cd-minutes");
     var cdSeconds = document.getElementById("cd-seconds");
-    var countdownNote = document.getElementById("countdown-note");
-    var deadline = Date.parse("2026-12-20T23:59:59-03:00");
     function pad2(n) { return String(n).padStart(2, "0"); }
     function updateCountdown() {
-      var diff = deadline - Date.now();
-      if (diff <= 0) {
-        cdDays.textContent = cdHours.textContent = cdMinutes.textContent = cdSeconds.textContent = "00";
-        if (countdownNote) countdownNote.textContent = "Últimas condições da campanha.";
-        return;
-      }
-      cdDays.textContent = pad2(Math.floor(diff / 86400000));
-      cdHours.textContent = pad2(Math.floor(diff % 86400000 / 3600000));
+      var now = new Date();
+      var endOfDay = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59, 999);
+      var diff = Math.max(0, endOfDay - now);
+      cdHours.textContent = pad2(Math.floor(diff / 3600000));
       cdMinutes.textContent = pad2(Math.floor(diff % 3600000 / 60000));
       cdSeconds.textContent = pad2(Math.floor(diff % 60000 / 1000));
     }
@@ -2067,7 +2132,7 @@
             entry.target.preload = "auto";
           }
         });
-      }, { rootMargin: "700px 0px" });
+      }, { rootMargin: "450px 0px" });
       /* Entrou na tela: toca. Saiu: pausa. */
       var playObserver = new IntersectionObserver(function(entries) {
         entries.forEach(function(entry) {
@@ -2155,7 +2220,7 @@
         if (!lightbox || !player) return;
         var card = video.closest(".review-card");
         var nameEl = card ? card.querySelector(".review-name") : null;
-        var src = video.getAttribute("data-src") || video.src;
+        var src = (video.src && video.src.indexOf("blob:") === 0) ? video.src : (video.getAttribute("data-src") || video.src);
         lastTrigger = trigger || video;
         lightboxCaption.textContent = nameEl
           ? "Vídeo da avaliação de " + nameEl.textContent.trim()
@@ -2171,17 +2236,11 @@
             player.setAttribute("src", u);
             if (video.getAttribute("poster") && video.getAttribute("poster").indexOf("assets/") !== 0) player.setAttribute("poster", video.getAttribute("poster"));
             player.load();
-            player.muted = false; player.volume = 1;
-            var pp = player.play();
-            if (pp && pp.catch) pp.catch(function () {
-              player.muted = true;
-              lightboxStatus.textContent = "Toque no alto-falante do vídeo para ouvir o som.";
-              var rr = player.play(); if (rr && rr.catch) rr.catch(function(){});
-            });
+            var pp = player.play(); if (pp && pp.catch) pp.catch(function () {});
           });
         } else if (player.getAttribute("src") !== src) {
           player.setAttribute("src", src);
-          if (video.getAttribute("poster")) player.setAttribute("poster", video.getAttribute("poster"));
+          if (video.getAttribute("poster") && video.getAttribute("poster").indexOf("assets/") !== 0) player.setAttribute("poster", video.getAttribute("poster"));
           player.load();
         }
         /* Continua de onde a prévia estava, quando já tinha carregado. */
@@ -2194,7 +2253,7 @@
         lightbox.classList.add("open");
         document.body.style.overflow = "hidden";
         /* Play dentro do gesto do toque: é o que o iOS/Android exige pro som. */
-        var p = pendingAsset ? null : player.play();
+        var p = player.play();
         if (p && p.catch) {
           p.catch(function () {
             player.muted = true;
