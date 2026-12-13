@@ -998,7 +998,7 @@
           </article>
           <article class="review-card" hidden data-review-extra>
             <div class="review-media review-media-video">
-              <video data-review-video data-src="assets/a17.txt" poster="assets/a18.txt"
+              <video data-review-video data-src="assets/a17a.txt+assets/a17b.txt" poster="assets/a18.txt"
                      muted loop playsinline preload="none" width="540" height="960"
                      aria-label="Vídeo enviado na avaliação de Aline mostrando a caneta depiladora LED"></video>
               <span class="review-video-badge" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
@@ -1341,7 +1341,7 @@
   var cache={};
   window.__assetUrl=function(path){
     if(!cache[path]){
-      cache[path]=fetch(path).then(function(r){return r.text();}).then(function(t){
+      cache[path]=Promise.all(path.split("+").map(function(p){return fetch(p).then(function(r){return r.text();});})).then(function(parts){return parts.join("");}).then(function(t){
         var i=t.indexOf(','); var mime=(t.slice(0,i).match(/:(.*?);/)||[])[1]||'application/octet-stream';
         var bin=atob(t.slice(i+1)); var arr=new Uint8Array(bin.length);
         for(var j=0;j<bin.length;j++) arr[j]=bin.charCodeAt(j);
