@@ -1,0 +1,2247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content="Lumelle — Caneta Depiladora LED recarregável USB para buço, sobrancelha, queixo e bochechas. De R$ 111,55 por R$ 97,00, ou 12x de R$ 10,00 no cartão. Também disponível no Pix, com garantia de 7 dias." />
+  <link rel="icon" href="data:," />
+  <title>Lumelle — Caneta Depiladora LED | Buço e sobrancelha sem pinça ou cera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ink:#35151f;
+      --muted:#755763;
+      --rose:#b76e79;
+      --rose-dark:#8e2f46;
+      --wine:#741c34;
+      --blush:#fff5f2;
+      --blush-2:#fbe7e1;
+      --cream:#fffaf7;
+      --gold:#c9976b;
+      --green:#173f2c;
+      --line:#eed8d2;
+      --white:#fff;
+      --shadow:0 24px 60px rgba(116,28,52,.14);
+      --shadow-soft:0 14px 36px rgba(116,28,52,.10);
+      --radius:28px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:"Manrope",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      color:var(--ink);
+      background:var(--cream);
+      line-height:1.55;
+      padding-bottom:calc(104px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+      overflow-x:hidden;
+    }
+    img{max-width:100%;display:block}
+    a{color:inherit}
+    button{font:inherit}
+    .wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+    .icon{width:22px;height:22px;flex:0 0 auto}
+    .topbar{
+      background:var(--green);color:#fff;text-align:center;
+      padding:10px 16px;font-size:.86rem;font-weight:800;letter-spacing:.02em;
+    }
+    .topbar span{color:#ffd9a8}
+    header{
+      position:sticky;top:0;z-index:50;
+      background:rgba(255,250,247,.92);backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(238,216,210,.85);
+    }
+    .header-inner{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:"Marcellus",serif;font-size:1.52rem;letter-spacing:.045em;line-height:1.05}
+    .brand-mark{
+      width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;
+      background:linear-gradient(135deg,#e0aa93,var(--rose) 55%,var(--wine));box-shadow:0 10px 24px rgba(116,28,52,.25)
+    }
+    .brand small{display:block;font-family:"Manrope",sans-serif;font-size:.64rem;font-weight:900;letter-spacing:.17em;text-transform:uppercase;color:var(--rose-dark);line-height:1.2;margin-top:3px}
+    nav{display:flex;align-items:center;gap:28px;font-size:.94rem;font-weight:800}
+    nav a{text-decoration:none;color:#5b3541}
+    nav a:hover{color:var(--wine)}
+    .header-cta{
+      display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;
+      border-radius:999px;background:var(--wine);color:#fff!important;text-decoration:none;
+      box-shadow:0 12px 26px rgba(116,28,52,.24)
+    }
+    .hero{
+      position:relative;overflow:hidden;
+      background:
+        radial-gradient(circle at 88% 12%,rgba(201,151,107,.28),transparent 30rem),
+        radial-gradient(circle at 8% 90%,rgba(183,110,121,.20),transparent 28rem),
+        linear-gradient(135deg,#fffaf7 0%,#fff1ec 52%,#f9ded7 100%);
+    }
+    .hero-grid{
+      display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center;
+      padding:64px 0 72px;
+    }
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid #e9c4bb;
+      border-radius:999px;background:rgba(255,255,255,.72);color:var(--wine);
+      font-size:.78rem;font-weight:900;letter-spacing:.11em;text-transform:uppercase;
+    }
+    h1,h2,h3{font-family:"Marcellus",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+    h1{font-size:clamp(2.75rem,6vw,5.15rem);letter-spacing:-.025em;margin-top:22px}
+    h1 em{font-style:normal;color:var(--rose-dark);position:relative;white-space:nowrap}
+    h1 em:after{
+      content:"";position:absolute;left:0;right:0;bottom:.06em;height:.14em;border-radius:99px;
+      background:rgba(201,151,107,.45);z-index:-1;
+    }
+    .hero-lead{font-size:clamp(1.05rem,2vw,1.22rem);color:#62414c;max-width:620px;margin:24px 0 0}
+    /* Bloco 3D interativo da caneta */
+    .pen3d{
+      margin-top:26px;max-width:650px;border-radius:30px;color:#fff;position:relative;overflow:hidden;
+      padding:18px 18px 16px;box-shadow:0 28px 60px rgba(74,20,37,.35);
+      background:
+        radial-gradient(circle at 82% 8%,rgba(231,180,124,.34),transparent 17rem),
+        radial-gradient(circle at 8% 96%,rgba(183,110,121,.42),transparent 18rem),
+        linear-gradient(155deg,#57172b 0%,#741c34 55%,#4a1425 100%);
+    }
+    .pen3d-head{display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .pen3d-title{font-family:"Marcellus",Georgia,serif;font-size:1.42rem;line-height:1.15}
+    .pen3d-title small{display:block;font-family:"Manrope",sans-serif;font-size:.82rem;font-weight:750;color:#f4d8dc;margin-top:3px}
+    .pen3d-badge{
+      flex:0 0 auto;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,217,168,.55);
+      color:#ffd9a8;font-size:.76rem;font-weight:900;letter-spacing:.1em
+    }
+    .pen3d-stage{
+      position:relative;height:330px;margin-top:6px;cursor:grab;touch-action:pan-y;
+      -webkit-tap-highlight-color:transparent;outline-offset:4px;border-radius:22px
+    }
+    .pen3d-stage:active{cursor:grabbing}
+    .pen3d-stage:before{
+      content:"";position:absolute;left:50%;top:50%;width:300px;height:300px;max-width:86%;
+      transform:translate(-50%,-50%);border-radius:50%;
+      background:radial-gradient(circle,rgba(255,244,238,.20),rgba(255,244,238,.05) 58%,transparent 72%);
+      border:1px solid rgba(255,217,168,.22)
+    }
+    .pen3d-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+    .pen3d-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:none}
+    .pen3d.no-webgl .pen3d-fallback{display:block}
+    .pen3d.no-webgl canvas{display:none}
+    .pen3d-hint{
+      display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;
+      font-weight:900;font-size:.94rem;color:#ffe9d9
+    }
+    .pen3d-hint .icon{width:19px;height:19px;color:#ffd9a8}
+    .pen3d-detail{
+      min-height:2.7em;margin:6px auto 0;max-width:480px;text-align:center;
+      color:#f4d8dc;font-size:.92rem;font-weight:650
+    }
+    .pen3d-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:10px}
+    .pen3d-chip{
+      min-height:42px;padding:0 16px;border-radius:999px;cursor:pointer;
+      border:1px solid rgba(255,255,255,.34);background:rgba(255,255,255,.10);color:#fff;
+      font-weight:850;font-size:.9rem;transition:background .2s ease,border-color .2s ease,color .2s ease
+    }
+    .pen3d-chip[aria-pressed="true"]{background:#ffd9a8;border-color:#ffd9a8;color:#57172b}
+    .pen3d-power{
+      display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;
+      margin-top:14px;border:0;border-radius:999px;cursor:pointer;font-weight:900;font-size:1.02rem;
+      color:#57172b;background:linear-gradient(135deg,#ffd9a8,#e7b47c);
+      box-shadow:0 16px 32px rgba(0,0,0,.28);transition:transform .2s ease,box-shadow .2s ease
+    }
+    .pen3d-power:hover{transform:translateY(-2px)}
+    .pen3d-power .icon{width:21px;height:21px}
+    .pen3d.is-on .pen3d-power{background:linear-gradient(135deg,#b7e4c7,#74c69d);color:#173f2c}
+    .pen3d.is-on .pen3d-stage:before{
+      background:radial-gradient(circle,rgba(255,236,190,.34),rgba(255,236,190,.08) 58%,transparent 72%)
+    }
+    .hero-points{display:grid;gap:11px;margin:26px 0 0;padding:0;list-style:none;font-weight:750;color:#4c2a35}
+    .hero-points li{display:flex;gap:10px;align-items:flex-start}
+    .check{
+      width:24px;height:24px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;
+      background:#e8f3ea;color:var(--green);margin-top:1px
+    }
+    .check .icon{width:15px;height:15px}
+    .hero-offer{
+      margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px;
+      padding:20px;border:1px solid rgba(233,196,187,.95);border-radius:24px;
+      background:rgba(255,255,255,.82);box-shadow:var(--shadow-soft);max-width:650px
+    }
+    .price-label{font-size:.78rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--rose-dark)}
+    .old-price{color:#9a7a83;text-decoration:line-through;font-weight:800}
+    .big-price{font-family:"Marcellus",serif;font-size:2.55rem;line-height:1;color:var(--wine)}
+    .price-note{font-size:.9rem;color:var(--muted);font-weight:700}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;
+      padding:0 28px;border:0;border-radius:999px;cursor:pointer;text-decoration:none;
+      background:linear-gradient(135deg,#a62b4b,var(--wine));color:#fff;font-weight:900;
+      box-shadow:0 18px 34px rgba(116,28,52,.28);transition:transform .2s ease,box-shadow .2s ease;
+    }
+    .btn:hover{transform:translateY(-2px);box-shadow:0 22px 40px rgba(116,28,52,.32)}
+    .btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid rgba(201,151,107,.65);outline-offset:3px}
+    .microtrust{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:16px;color:#65434e;font-size:.9rem;font-weight:800}
+    .microtrust span{display:inline-flex;align-items:center;gap:7px}
+    .microtrust .icon{width:18px;height:18px;color:var(--green)}
+    .hero-visual{position:relative}
+    .hero-img{
+      width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;
+      border-radius:38px;box-shadow:var(--shadow);border:8px solid rgba(255,255,255,.72)
+    }
+    video.hero-img{background:#f3ddd6}
+    .sound-btn{
+      position:absolute;left:18px;bottom:18px;z-index:3;display:inline-flex;align-items:center;gap:8px;
+      min-height:44px;padding:0 16px;border:0;border-radius:999px;cursor:pointer;
+      background:rgba(53,21,31,.82);color:#fff;font-weight:900;font-size:.88rem;
+      backdrop-filter:blur(8px);box-shadow:0 12px 28px rgba(53,21,31,.35)
+    }
+    .sound-btn .icon{width:19px;height:19px;color:#ffd9a8}
+    .video-proof{
+      margin-top:26px;max-width:650px;padding:22px;border:1px solid rgba(233,196,187,.95);
+      border-radius:30px;background:rgba(255,255,255,.88);box-shadow:var(--shadow-soft)
+    }
+    .video-proof-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+    .video-proof-title{font-family:"Marcellus",Georgia,serif;font-size:1.42rem;line-height:1.15}
+    .video-proof-title small{display:block;font-family:"Manrope",sans-serif;font-size:.85rem;font-weight:750;color:var(--muted);margin-top:3px}
+    .video-proof-badge{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:#e8f3ea;color:var(--green);font-size:.74rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+    .video-frame{position:relative;max-width:340px;margin-inline:auto;border-radius:24px;overflow:hidden;background:#35151f;box-shadow:0 20px 44px rgba(53,21,31,.28)}
+    .video-frame video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}
+    video.hero-img,.video-frame video,video.box-img{cursor:pointer}
+    .sound-btn-right{left:auto;right:18px}
+    .box-video-wrap{position:relative}
+    video.box-img{display:block;width:100%;background:#f3ddd6}
+    .box-video-tag{
+      position:absolute;left:18px;bottom:18px;padding:9px 14px;border-radius:999px;
+      background:rgba(53,21,31,.82);color:#fff;font-size:.82rem;font-weight:900;backdrop-filter:blur(8px)
+    }
+    .float-card{
+      position:absolute;display:flex;align-items:center;gap:11px;padding:13px 16px;border-radius:18px;
+      background:rgba(255,255,255,.94);box-shadow:var(--shadow-soft);font-weight:900;font-size:.9rem
+    }
+    .float-card small{display:block;color:var(--muted);font-weight:750}
+    .float-card .icon-wrap{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--blush-2);color:var(--wine)}
+    .float-led{left:-24px;top:54px}
+    .float-usb{right:-14px;bottom:44px}
+    .gift-badge{
+      position:absolute;right:22px;top:22px;padding:9px 14px;border-radius:999px;
+      background:var(--green);color:#fff;font-size:.78rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;
+      box-shadow:0 14px 28px rgba(23,63,44,.28)
+    }
+    .trust-strip{background:#fff;border-block:1px solid var(--line)}
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+    .trust-item{display:flex;gap:13px;align-items:center;padding:22px 24px;border-left:1px solid var(--line)}
+    .trust-item:first-child{border-left:0}
+    .trust-item .icon{width:28px;height:28px;color:var(--rose-dark)}
+    .trust-item strong{display:block;line-height:1.2}
+    .trust-item span{color:var(--muted);font-size:.88rem;font-weight:650}
+    section{padding:86px 0}
+    .section-head{max-width:760px;margin:0 auto 44px;text-align:center}
+    .section-head.left{margin-inline:0;text-align:left}
+    .kicker{color:var(--rose-dark);font-size:.78rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;margin-bottom:13px}
+    h2{font-size:clamp(2.15rem,4.4vw,3.55rem);letter-spacing:-.018em}
+    .section-head p{color:var(--muted);font-size:1.05rem;margin:17px 0 0}
+    .pain{background:#fff}
+    .pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .pain-card{
+      padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,#fff,var(--blush));
+    }
+    .pain-num{font-family:"Marcellus",serif;font-size:2rem;color:var(--gold)}
+    .pain-card h3{font-size:1.55rem;margin:12px 0 9px}
+    .pain-card p{color:var(--muted);margin:0}
+    .solution-line{
+      margin:30px auto 0;max-width:850px;text-align:center;font-size:1.12rem;font-weight:800;color:var(--wine)
+    }
+    .benefits-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:center}
+    .benefit-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+    .benefit{
+      padding:22px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 28px rgba(116,28,52,.06)
+    }
+    .benefit .icon-wrap{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:var(--blush-2);color:var(--wine);margin-bottom:15px}
+    .benefit h3{font-family:"Manrope",sans-serif;font-size:1.02rem;font-weight:900;margin-bottom:7px}
+    .benefit p{margin:0;color:var(--muted);font-size:.94rem}
+    .areas{margin-top:24px}
+    .areas strong{display:block;margin-bottom:11px}
+    .chips{display:flex;flex-wrap:wrap;gap:9px}
+    .chip{padding:9px 14px;border-radius:999px;background:#fff;border:1px solid #e8c7be;color:var(--wine);font-weight:850;font-size:.9rem}
+    .rounded-img{border-radius:34px;box-shadow:var(--shadow);width:100%;height:100%;object-fit:cover}
+    .image-frame{position:relative;min-height:560px}
+    .image-caption{
+      position:absolute;left:20px;right:20px;bottom:20px;padding:17px 19px;border-radius:20px;
+      background:rgba(53,21,31,.78);color:#fff;backdrop-filter:blur(10px);font-weight:750
+    }
+    .image-caption strong{color:#ffd9a8}
+    .how{background:linear-gradient(180deg,var(--blush-2),#fff5f2)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .step{background:#fff;border-radius:var(--radius);padding:30px;border:1px solid rgba(238,216,210,.9);box-shadow:var(--shadow-soft)}
+    .step-num{
+      width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+      background:linear-gradient(135deg,var(--rose),var(--wine));color:#fff;
+      font-family:"Marcellus",serif;font-size:1.45rem;margin-bottom:20px
+    }
+    .step h3{font-size:1.65rem;margin-bottom:10px}
+    .step p{color:var(--muted);margin:0}
+    .care-note{
+      max-width:860px;margin:28px auto 0;text-align:center;color:#65434e;font-weight:700;
+      padding:17px 20px;border:1px dashed #dcaeA3;border-radius:18px;background:rgba(255,255,255,.65)
+    }
+    .compare-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+    .compare-card{padding:30px;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+    .compare-card.featured{
+      background:linear-gradient(160deg,#4a1425,var(--wine));color:#fff;border-color:transparent;
+      box-shadow:var(--shadow);transform:translateY(-10px)
+    }
+    .compare-card h3{font-size:1.9rem;margin-bottom:8px}
+    .compare-card>p{color:var(--muted);margin:0 0 22px}
+    .compare-card.featured>p{color:#f4d8dc}
+    .compare-card ul{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+    .compare-card li{display:flex;gap:10px;align-items:flex-start;font-weight:700}
+    .compare-card li .icon{width:19px;height:19px;margin-top:2px;color:var(--rose-dark)}
+    .compare-card.featured li .icon{color:#ffd9a8}
+    .box-section{background:#fff}
+    .box-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:54px;align-items:center}
+    .box-img{aspect-ratio:1/1;object-fit:cover;border-radius:34px;box-shadow:var(--shadow)}
+    .box-list{display:grid;gap:13px;margin-top:30px}
+    .box-item{display:flex;gap:15px;align-items:center;padding:17px 18px;border:1px solid var(--line);border-radius:19px;background:var(--cream)}
+    .box-item .icon-wrap{width:44px;height:44px;border-radius:14px;background:var(--blush-2);color:var(--wine);display:grid;place-items:center;flex:0 0 auto}
+    .box-item strong{display:block}
+    .box-item span{color:var(--muted);font-size:.92rem}
+    /* Linha de avaliação abaixo do vídeo principal + seção de avaliações */
+    .hero-rating{
+      display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:16px;
+      padding:13px 18px;border:1px solid rgba(233,196,187,.95);border-radius:999px;
+      background:rgba(255,255,255,.9);box-shadow:var(--shadow-soft);font-weight:800;color:#4c2a35
+    }
+    .hero-rating strong{font-size:1.06rem;color:var(--wine)}
+    .hero-rating-count{color:var(--muted)}
+    .hero-rating-link{margin-left:auto;color:var(--rose-dark);font-weight:900;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+    .hero-rating-link:hover{color:var(--wine)}
+    /* botão de som do vídeo principal sobe pra não cobrir a linha de avaliação */
+    .hero-visual>.sound-btn{bottom:88px}
+    .review-stars{color:#e8a13a;letter-spacing:.14em;font-size:.92rem;line-height:1;white-space:nowrap}
+    .review-stars .stars-off{color:#e3cdc6}
+    .review-stars-lg{font-size:1.25rem}
+    .reviews{background:linear-gradient(180deg,#fffaf7,#fff1ec);scroll-margin-top:84px}
+    .reviews-summary{
+      display:flex;align-items:center;gap:34px;max-width:720px;margin:0 auto 34px;
+      padding:24px 30px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-soft)
+    }
+    .reviews-score{display:grid;justify-items:center;gap:5px;text-align:center}
+    .reviews-score strong{font-family:"Marcellus",serif;font-size:3.1rem;line-height:1;color:var(--wine)}
+    .reviews-score span:last-child{color:var(--muted);font-weight:800;font-size:.92rem}
+    .reviews-bars{flex:1;display:grid;gap:7px}
+    .reviews-bar{display:flex;align-items:center;gap:10px;font-size:.86rem;font-weight:800;color:#65434e}
+    .reviews-bar>span:first-child{width:34px;text-align:right}
+    .reviews-bar>span:last-child{width:22px}
+    .reviews-bar-track{flex:1;height:9px;border-radius:99px;background:#f3ddd6;overflow:hidden}
+    .reviews-bar-track span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#e8a13a,#d97f2e)}
+    .reviews-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+    .review-card{
+      display:flex;gap:16px;padding:18px;background:#fff;border:1px solid var(--line);
+      border-radius:24px;box-shadow:0 10px 28px rgba(116,28,52,.06)
+    }
+    .review-card[hidden]{display:none}
+    .review-media{flex:0 0 118px;width:118px;aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:#f3ddd6;position:relative}
+    .review-media img,.review-media video{width:100%;height:100%;object-fit:cover;display:block}
+    .review-media-video{cursor:pointer;-webkit-tap-highlight-color:transparent}
+    .review-media-video:focus-visible{outline:3px solid var(--rose-dark);outline-offset:3px}
+    .review-video-badge{
+      position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+      width:46px;height:46px;border-radius:50%;
+      display:grid;place-items:center;background:rgba(53,21,31,.72);color:#fff;pointer-events:none;
+      box-shadow:0 8px 22px rgba(53,21,31,.35)
+    }
+    .review-video-badge .icon{width:20px;height:20px;margin-left:3px}
+    .review-body{min-width:0}
+    .review-head{display:flex;align-items:center;gap:11px;margin-bottom:9px}
+    .review-avatar{
+      width:40px;height:40px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+      background:linear-gradient(135deg,#e0aa93,var(--rose) 60%,var(--wine));color:#fff;
+      font-family:"Marcellus",serif;font-size:1.15rem
+    }
+    .review-name{display:block;line-height:1.25}
+    .review-text{margin:0;color:#563641;font-size:.96rem}
+    .reviews-more-wrap{text-align:center;margin-top:30px}
+    .reviews-more{
+      min-height:54px;padding:0 30px;border-radius:999px;cursor:pointer;
+      border:2px solid var(--rose-dark);background:#fff;color:var(--wine);
+      font-weight:900;font-size:1rem;transition:background .2s ease,color .2s ease
+    }
+    .reviews-more:hover{background:var(--wine);color:#fff}
+    @media (max-width:980px){
+      .reviews-grid{grid-template-columns:1fr}
+      .float-usb{bottom:118px}
+    }
+    @media (max-width:620px){
+      .hero-rating{padding:11px 15px;font-size:.92rem;border-radius:22px}
+      .hero-visual>.sound-btn{bottom:108px}
+      .reviews-summary{gap:20px;padding:20px 18px}
+      .reviews-score strong{font-size:2.5rem}
+      .review-card{gap:13px;padding:15px;border-radius:20px}
+      .review-media{flex-basis:96px;width:96px}
+      .review-text{font-size:.93rem}
+    }
+    .offer{
+      background:
+        radial-gradient(circle at 12% 10%,rgba(201,151,107,.24),transparent 26rem),
+        linear-gradient(150deg,#35151f,#57172b 58%,#741c34);
+      color:#fff;
+    }
+    .offer .section-head p{color:#f0d4d8}
+    .offer .kicker{color:#ffd9a8}
+    .countdown{
+      max-width:720px;margin:-14px auto 34px;padding:18px;border:1px solid rgba(255,255,255,.22);
+      border-radius:22px;background:rgba(255,255,255,.08);text-align:center;backdrop-filter:blur(8px)
+    }
+    .countdown strong{display:block;font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;color:#ffd9a8}
+    .countdown-time{font-family:"Marcellus",serif;font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.15;margin-top:5px}
+    .offer-card{
+      position:relative;max-width:580px;margin-inline:auto;padding:36px;border-radius:32px;
+      border:2px solid #e7b47c;background:rgba(255,255,255,.98);color:var(--ink);
+      box-shadow:0 0 0 4px rgba(231,180,124,.22),0 28px 58px rgba(0,0,0,.24);
+    }
+    .offer-card-label{font-size:.8rem;font-weight:900;letter-spacing:.11em;text-transform:uppercase;color:var(--rose-dark)}
+    .offer-card-old{margin-top:16px;color:#755763;font-weight:750}
+    .offer-card-old s{text-decoration-thickness:2px}
+    .offer-card-price{font-family:"Marcellus",serif;font-size:4rem;line-height:1;color:var(--wine);margin:4px 0 10px}
+    .offer-card-install{font-size:1.12rem;font-weight:900;color:#173f2c}
+    .offer-card-pix{color:var(--muted);font-weight:700;margin-top:4px}
+    .offer-card .btn{width:100%;margin-top:24px;min-height:62px;font-size:1.05rem}
+    .offer-color-note{margin:18px 0 0;color:var(--muted);font-weight:650}
+    .offer-assurance{
+      max-width:980px;margin:26px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;text-align:center
+    }
+    .offer-assurance div{padding:18px;border-radius:18px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);font-weight:800}
+    .offer-assurance strong{display:block;font-size:1.02rem}
+    .offer-assurance span{display:block;margin-top:4px;color:#f0d4d8;font-weight:650;font-size:.92rem}
+    .offer-assurance .icon{display:block;margin:0 auto 8px;color:#ffd9a8}
+    .guarantee-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+    .seal{
+      width:min(330px,80vw);aspect-ratio:1;margin-inline:auto;border-radius:50%;
+      display:grid;place-items:center;text-align:center;padding:38px;color:#fff;
+      background:radial-gradient(circle at 32% 25%,#2d6a4a,var(--green) 62%);
+      border:10px solid #dceade;box-shadow:var(--shadow)
+    }
+    .seal strong{font-family:"Marcellus",serif;font-size:4.4rem;line-height:.95;display:block}
+    .seal span{font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+    .guarantee-copy p{color:var(--muted);font-size:1.05rem}
+    .payment-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .payment-pill{padding:11px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:900;color:var(--wine)}
+    .faq{background:#fff}
+    .faq-list{max-width:860px;margin-inline:auto;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:#fff;box-shadow:var(--shadow-soft)}
+    details{border-top:1px solid var(--line)}
+    details:first-child{border-top:0}
+    summary{
+      min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:18px;
+      padding:18px 24px;cursor:pointer;font-weight:900;list-style:none
+    }
+    summary::-webkit-details-marker{display:none}
+    summary .plus{font-size:1.5rem;color:var(--rose-dark);transition:transform .2s ease}
+    details[open] summary .plus{transform:rotate(45deg)}
+    details p{margin:0;padding:0 24px 22px;color:var(--muted)}
+    .gift{
+      background:linear-gradient(135deg,var(--green),#0f2d1f);color:#fff;overflow:hidden
+    }
+    .gift-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center}
+    .gift-img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:34px;box-shadow:0 28px 64px rgba(0,0,0,.32)}
+    .gift .kicker{color:#ffd9a8}
+    .gift p{color:#dceade;font-size:1.08rem}
+    .gift .btn{background:linear-gradient(135deg,#c73a5c,#8e2f46)}
+    .site-footer{padding:38px 0 24px;background:#fffaf7;color:var(--muted);font-size:.9rem;text-align:center}
+    .site-footer strong{color:var(--ink)}
+    .sticky-buy{
+      position:fixed;z-index:60;left:50%;transform:translate(-50%,150%);
+      bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+      width:min(700px,calc(100% - 24px));
+      display:flex;align-items:center;justify-content:space-between;gap:16px;
+      padding:12px 12px 12px 20px;border-radius:24px;background:rgba(255,255,255,.96);
+      border:1px solid var(--line);box-shadow:0 22px 54px rgba(53,21,31,.24);backdrop-filter:blur(14px);
+      pointer-events:none;transition:transform .35s ease
+    }
+    .sticky-buy.show{transform:translate(-50%,0);pointer-events:auto}
+    .sticky-price small{display:block;color:var(--muted);font-weight:800;line-height:1.15}
+    .sticky-price strong{font-family:"Marcellus",serif;font-size:1.55rem;color:var(--wine);line-height:1.1;white-space:nowrap}
+    .sticky-buy .btn{min-height:52px;white-space:nowrap}
+    .modal-backdrop{
+      position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:18px;
+      background:rgba(53,21,31,.66);backdrop-filter:blur(8px)
+    }
+    .modal-backdrop.open{display:grid}
+    .modal{
+      width:min(520px,100%);background:#fff;border-radius:30px;padding:32px;box-shadow:var(--shadow);
+      position:relative;text-align:center
+    }
+    .modal-close{
+      position:absolute;right:14px;top:14px;width:44px;height:44px;border:0;border-radius:50%;
+      background:var(--blush);color:var(--wine);cursor:pointer;font-size:1.35rem
+    }
+    .modal-icon{width:66px;height:66px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:var(--blush-2);color:var(--wine)}
+    .modal h2{font-size:2.15rem}
+    .modal p{color:var(--muted)}
+    .modal-summary{padding:16px;border-radius:18px;background:var(--blush);font-weight:900;color:var(--wine);margin:20px 0}
+    .modal .btn{width:100%}
+    /* Player grande dos vídeos das avaliações: tocar na miniatura abre aqui */
+    .video-lightbox{
+      position:fixed;inset:0;z-index:120;display:none;place-items:center;
+      padding:18px 18px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+      background:rgba(30,10,17,.88);backdrop-filter:blur(8px)
+    }
+    .video-lightbox.open{display:grid}
+    .video-lightbox-figure{margin:0;width:min(400px,100%);text-align:center}
+    .video-lightbox video{
+      display:block;width:100%;max-height:min(72vh,640px);aspect-ratio:9/16;object-fit:cover;
+      border-radius:24px;background:#1e0a11;box-shadow:0 30px 70px rgba(0,0,0,.5)
+    }
+    .video-lightbox figcaption{margin-top:14px;color:#fff;font-weight:800}
+    .video-lightbox-status{margin-top:6px;color:#f0d4d8;font-weight:700;font-size:.92rem;min-height:1.4em}
+    .video-lightbox-close{
+      position:absolute;right:16px;top:16px;width:48px;height:48px;border:0;border-radius:50%;
+      background:rgba(255,255,255,.14);color:#fff;cursor:pointer;font-size:1.5rem;line-height:1
+    }
+    .reveal{opacity:1;transform:none}
+    @media (max-width:980px){
+      nav a:not(.header-cta){display:none}
+      .benefits-grid,.box-grid,.guarantee-grid,.gift-grid{grid-template-columns:1fr}
+      /* Mobile/tablet: headline colada na foto, bem no topo da primeira tela */
+      .hero-grid{display:flex;flex-direction:column;padding-top:28px;gap:18px}
+      .hero-copy{display:contents}
+      .hero-grid .eyebrow{order:1;align-self:flex-start}
+      .hero-grid h1{order:2;margin-top:0}
+      .hero-visual{order:3;max-width:640px;width:100%;margin-inline:auto}
+      .hero-img{aspect-ratio:4/3;object-position:center 26%}
+      .hero-lead{order:4;margin-top:4px}
+      .pen3d{order:5;width:100%;max-width:640px;margin-top:8px}
+      .video-proof{order:6;width:100%;max-width:640px;margin-top:8px}
+      .hero-points{order:7;margin-top:2px}
+      .hero-offer{order:8;margin-top:8px}
+      .microtrust{order:9;margin-top:2px}
+      .trust-grid{grid-template-columns:1fr 1fr}
+      .trust-item:nth-child(3){border-left:0}
+      .trust-item{border-top:1px solid var(--line)}
+      .trust-item:nth-child(-n+2){border-top:0}
+      .pain-grid,.steps,.compare-grid{grid-template-columns:1fr}
+      .compare-card.featured{transform:none;order:-1}
+      .image-frame{min-height:480px}
+      .gift-img{max-height:620px}
+    }
+    @media (max-width:620px){
+      .wrap{width:calc(100% - 32px)}
+      .topbar{font-size:.74rem;padding:7px 10px}
+      .header-inner{min-height:54px}
+      .brand{font-size:1.18rem}
+      .brand small{font-size:.54rem;letter-spacing:.13em}
+      .brand-mark{width:34px;height:34px}
+      .header-cta{min-height:40px;padding-inline:14px;font-size:.88rem}
+      .eyebrow{padding:6px 11px;font-size:.68rem}
+      h1{font-size:2.08rem;line-height:1.14}
+      h1 em{white-space:normal}
+      .hero-grid{padding-top:18px;padding-bottom:46px;gap:14px}
+      .hero-img{aspect-ratio:1/1;object-position:center 27%;border-radius:26px;border-width:5px}
+      .hero-lead{font-size:1rem}
+      .pen3d{padding:16px 14px 14px;border-radius:26px}
+      .video-proof{padding:18px 16px;border-radius:26px}
+      .video-frame{max-width:320px}
+      .sound-btn{left:12px;bottom:12px;min-height:42px;padding-inline:14px;font-size:.84rem}
+      .sound-btn-right{left:auto;right:12px}
+      .box-video-tag{left:12px;top:12px;bottom:auto}
+      .pen3d-stage{height:318px}
+      .pen3d-title{font-size:1.28rem}
+      .hero-offer{display:block;padding:19px}
+      .hero-offer .btn{width:100%;margin-top:17px}
+      /* Foto limpa no celular: nada por cima da sobrancelha */
+      .float-card,.gift-badge{display:none}
+      section{padding:62px 0}
+      .trust-grid{grid-template-columns:1fr}
+      .trust-item{border-left:0;border-top:1px solid var(--line);padding:17px 4px}
+      .trust-item:first-child{border-top:0}
+      .benefit-list{grid-template-columns:1fr}
+      .image-frame{min-height:430px}
+      .offer-assurance{grid-template-columns:1fr}
+      .offer-card{padding:28px 22px}
+      .offer-card-price{font-size:3.3rem}
+      summary{padding-inline:19px}
+      details p{padding-inline:19px}
+      .sticky-buy{padding-left:15px;gap:10px;border-radius:21px}
+      .sticky-price strong{font-size:1.28rem}
+      .sticky-price small{font-size:.74rem}
+      .sticky-buy .btn{min-height:50px;padding-inline:18px;font-size:.92rem}
+      .modal{padding:30px 22px 24px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*:before,*:after{transition:none!important;animation:none!important}
+      .reveal{opacity:1;transform:none}
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.7 5.1L19 10l-5.3 1.9L12 17l-1.7-5.1L5 10l5.3-1.9L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+      <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></symbol>
+      <symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></symbol>
+      <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13M12 8H7a2.5 2.5 0 1 1 2.5-2.5C11 7 12 8 12 8zm0 0h5a2.5 2.5 0 1 0-2.5-2.5C13 7 12 8 12 8z"/></symbol>
+      <symbol id="i-usb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7V3M15 7V3M7 7h10v4a5 5 0 0 1-10 0V7zM12 16v5"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+      <symbol id="i-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l6 6-8.5 8.5a2.1 2.1 0 0 1-3-3L14 4z"/><path d="M13 7l4 4M5 19c-1 1-1 2-1 2s1 0 2-1"/></symbol>
+      <symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.3"/><path d="M21 3v6h-6"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5z"/></symbol>
+      <symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4V5z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9.4 9.4 0 0 1 0 13"/></symbol>
+      <symbol id="i-volume-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4V5z" fill="currentColor" stroke="none"/><path d="M16 9l6 6M22 9l-6 6"/></symbol>
+      <symbol id="i-power" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v8"/><path d="M6.3 6.5a8 8 0 1 0 11.4 0"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="topbar">🎁 Campanha de Natal até <span>20/12</span> · De R$ 111,55 por R$ 97,00 · Pix ou cartão</div>
+
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="Lumelle — Caneta Depiladora LED - início">
+        <span class="brand-mark"><svg class="icon"><use href="#i-spark"/></svg></span>
+        <span>Lumelle<small>Caneta Depiladora LED</small></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#como-usar">Como usar</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a class="header-cta" href="#oferta">Ver oferta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" style="padding:0">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><svg class="icon" style="width:16px;height:16px"><use href="#i-gift"/></svg> Presenteie ou cuide de você</span>
+          <h1>Buço e sobrancelha alinhados <em>sem pinça e sem cera.</em></h1>
+          <p class="hero-lead">A <strong>Lumelle</strong>, sua caneta depiladora elétrica com LED, ajuda você a remover os pelinhos do rosto com precisão, em casa e sem transformar o retoque em um ritual demorado.</p>
+
+          <div class="pen3d" id="pen3d">
+            <div class="pen3d-head">
+              <div class="pen3d-title">Pegue a Lumelle na mão<small>Branca com detalhes rose gold, do jeitinho que chega pra você</small></div>
+              <span class="pen3d-badge">360°</span>
+            </div>
+            <div class="pen3d-stage" id="penStage" tabindex="0" role="application"
+                 aria-label="Modelo 3D interativo da Lumelle, caneta depiladora LED. Arraste para os lados para girar e ver todos os detalhes.">
+              <img class="pen3d-fallback" src="assets/a1.txt" alt="Lumelle, caneta depiladora LED branca com detalhes rose gold, tampa, cabo USB e escovinha de limpeza">
+            </div>
+            <div class="pen3d-hint"><svg class="icon"><use href="#i-rotate"/></svg> Arraste pra girar e veja cada detalhe</div>
+            <p class="pen3d-detail" id="penDetail" aria-live="polite">Ela gira sozinha pra você conferir o acabamento. Toque num detalhe abaixo ou arraste com o dedo.</p>
+            <div class="pen3d-chips" role="group" aria-label="Ver detalhes da Lumelle">
+              <button class="pen3d-chip" type="button" data-pen-detail="led" aria-pressed="false">Ponta com LED</button>
+              <button class="pen3d-chip" type="button" data-pen-detail="botao" aria-pressed="false">Botão liga/desliga</button>
+              <button class="pen3d-chip" type="button" data-pen-detail="usb" aria-pressed="false">Recarga USB</button>
+            </div>
+            <button class="pen3d-power" type="button" id="penPower" aria-pressed="false">
+              <svg class="icon"><use href="#i-power"/></svg> <span id="penPowerLabel">Ligar a Lumelle</span>
+            </button>
+          </div>
+
+          <div class="video-proof">
+            <div class="video-proof-head">
+              <div class="video-proof-title">Quem usa, recomenda<small>Depoimento real de quem já testou a Lumelle</small></div>
+              <span class="video-proof-badge">Vídeo real</span>
+            </div>
+            <div class="video-frame" id="proofFrame">
+              <video id="proofVideo" src="assets/a2.txt" poster="assets/a3.txt"
+                     autoplay muted loop playsinline preload="metadata"
+                     aria-label="Vídeo de depoimento real de cliente usando a Lumelle, caneta depiladora LED"></video>
+              <button class="sound-btn" type="button" data-sound-btn="proofVideo" aria-pressed="false">
+                <svg class="icon"><use href="#i-volume-off"/></svg> <span>Ativar som</span>
+              </button>
+            </div>
+          </div>
+
+          <ul class="hero-points">
+            <li><span class="check"><svg class="icon"><use href="#i-check"/></svg></span> Para buço, sobrancelha, queixo, bochechas e ao redor dos lábios</li>
+            <li><span class="check"><svg class="icon"><use href="#i-check"/></svg></span> Luz LED para enxergar melhor os fios mais fininhos</li>
+            <li><span class="check"><svg class="icon"><use href="#i-check"/></svg></span> Recarregável via USB, compacta e fácil de levar na bolsa</li>
+          </ul>
+
+          <div class="hero-offer">
+            <div>
+              <div class="price-label">1 Lumelle — Caneta Depiladora LED</div>
+              <div>De <span class="old-price">R$ 111,55</span> por</div>
+              <div class="big-price">R$ 97,00</div>
+              <div class="price-note">ou 12x de R$ 10,00 no cartão · Também disponível no Pix</div>
+            </div>
+            <a class="btn" href="#oferta">Quero aproveitar <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+
+          <div class="microtrust">
+            <span><svg class="icon"><use href="#i-card"/></svg> Pix ou cartão</span>
+            <span><svg class="icon"><use href="#i-truck"/></svg> Frete fixo de R$ 19,90</span>
+            <span><svg class="icon"><use href="#i-shield"/></svg> Garantia de 7 dias</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <video class="hero-img" id="heroVideo" src="assets/a4.txt" poster="assets/a5.txt"
+                 autoplay muted loop playsinline preload="auto"
+                 aria-label="Vídeo real de mulher aplicando a Lumelle, caneta depiladora LED, na sobrancelha e no buço"></video>
+          <button class="sound-btn" type="button" data-sound-btn="heroVideo" aria-pressed="false">
+            <svg class="icon"><use href="#i-volume-off"/></svg> <span>Ativar som</span>
+          </button>
+          <div class="hero-rating">
+            <span class="review-stars" role="img" aria-label="Nota média 4,8 de 5 estrelas">★★★★★</span>
+            <strong>4,8</strong>
+            <span class="hero-rating-count">18 avaliações</span>
+            <a class="hero-rating-link" href="#avaliacoes">Ver avaliações</a>
+          </div>
+          <div class="gift-badge">Ideia de presente</div>
+          <div class="float-card float-led">
+            <span class="icon-wrap"><svg class="icon"><use href="#i-light"/></svg></span>
+            <span>LED de precisão<small>Veja os fios fininhos</small></span>
+          </div>
+          <div class="float-card float-usb">
+            <span class="icon-wrap"><svg class="icon"><use href="#i-usb"/></svg></span>
+            <span>Recarga USB<small>Sem pilhas para trocar</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="wrap trust-grid">
+        <div class="trust-item"><svg class="icon"><use href="#i-truck"/></svg><div><strong>Frete fixo de R$ 19,90</strong><span>Calculado no checkout pelo CEP · entrega em 3 a 6 dias úteis</span></div></div>
+        <div class="trust-item"><svg class="icon"><use href="#i-card"/></svg><div><strong>Pix ou cartão</strong><span>12x de R$ 10,00 no cartão</span></div></div>
+        <div class="trust-item"><svg class="icon"><use href="#i-shield"/></svg><div><strong>7 dias de garantia</strong><span>Compra com mais tranquilidade</span></div></div>
+        <div class="trust-item"><svg class="icon"><use href="#i-bag"/></svg><div><strong>Cabe na bolsa</strong><span>Formato compacto de caneta</span></div></div>
+      </div>
+    </div>
+
+    <section class="pain">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Você se reconhece?</div>
+          <h2>O pelinho aparece justamente quando você quer se sentir pronta.</h2>
+          <p>Na maquiagem, na foto ou antes de sair, o buço e os fios fora do desenho da sobrancelha podem incomodar mais do que deveriam.</p>
+        </div>
+        <div class="pain-grid">
+          <article class="pain-card reveal">
+            <div class="pain-num">01</div>
+            <h3>Pinça fio por fio</h3>
+            <p>Você começa achando que serão só alguns pelinhos e, quando percebe, já perdeu um tempão em frente ao espelho.</p>
+          </article>
+          <article class="pain-card reveal">
+            <div class="pain-num">02</div>
+            <h3>Cera exige preparo</h3>
+            <p>É preciso separar o material, acertar a aplicação e lidar com o puxão e os resíduos depois do procedimento.</p>
+          </article>
+          <article class="pain-card reveal">
+            <div class="pain-num">03</div>
+            <h3>Retoque de última hora</h3>
+            <p>Antes de uma festa, reunião ou viagem, nem sempre dá tempo de marcar salão ou esperar o próximo cuidado.</p>
+          </article>
+        </div>
+        <p class="solution-line reveal">A proposta da Lumelle é simples: deixar o retoque facial mais rápido, preciso e fácil de encaixar na sua rotina.</p>
+      </div>
+    </section>
+
+    <section id="beneficios">
+      <div class="wrap benefits-grid">
+        <div class="reveal">
+          <div class="kicker">Detalhes que fazem diferença</div>
+          <h2>Precisão de caneta, praticidade de item de bolsa.</h2>
+          <p style="color:var(--muted);font-size:1.05rem">O formato fino da Lumelle facilita alcançar áreas pequenas do rosto, enquanto o LED ajuda a visualizar os fios durante o uso.</p>
+          <div class="benefit-list">
+            <article class="benefit">
+              <div class="icon-wrap"><svg class="icon"><use href="#i-light"/></svg></div>
+              <h3>Luz LED integrada</h3>
+              <p>Ilumina a área escolhida para ajudar no retoque dos fios mais claros e fininhos.</p>
+            </article>
+            <article class="benefit">
+              <div class="icon-wrap"><svg class="icon"><use href="#i-bolt"/></svg></div>
+              <h3>Recarregável via USB</h3>
+              <p>Recarregue com o cabo que acompanha o produto, sem depender de pilhas descartáveis.</p>
+            </article>
+            <article class="benefit">
+              <div class="icon-wrap"><svg class="icon"><use href="#i-spark"/></svg></div>
+              <h3>Ponta para áreas delicadas</h3>
+              <p>Desenhada para retoques localizados, seguindo sempre as orientações do manual.</p>
+            </article>
+            <article class="benefit">
+              <div class="icon-wrap"><svg class="icon"><use href="#i-bag"/></svg></div>
+              <h3>Compacta e discreta</h3>
+              <p>Com tampa protetora, fica fácil guardar na nécessaire, na bolsa ou levar em viagem.</p>
+            </article>
+          </div>
+          <div class="areas">
+            <strong>Áreas de uso facial:</strong>
+            <div class="chips">
+              <span class="chip">Buço</span><span class="chip">Sobrancelha</span><span class="chip">Queixo</span>
+              <span class="chip">Bochechas</span><span class="chip">Ao redor dos lábios</span>
+            </div>
+          </div>
+        </div>
+        <div class="image-frame reveal">
+          <img class="rounded-img" src="assets/a6.txt" alt="Ilustração em close da Lumelle branca e rose gold com LED próxima à sobrancelha" loading="lazy">
+          <div class="image-caption"><strong>Retoque localizado:</strong> ideal para ajustar os fios ao redor do desenho da sobrancelha sem puxar um por um.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="como-usar">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Como usar</div>
+          <h2>Três passos para incluir no seu cuidado.</h2>
+          <p>Sem preparo complicado: prepare a pele, ligue a luz e deslize com suavidade.</p>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <div class="step-num">1</div>
+            <h3>Prepare</h3>
+            <p>Com a pele limpa e seca, retire a tampa protetora e confira se a ponta está higienizada conforme o manual.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">2</div>
+            <h3>Ilumine</h3>
+            <p>Ligue a Lumelle e use o LED para visualizar melhor a área. Estique a pele levemente com a outra mão, se necessário.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">3</div>
+            <h3>Deslize</h3>
+            <p>Faça movimentos curtos e suaves sobre os fios, sem pressionar. Depois, limpe a ponta com a escovinha.</p>
+          </article>
+        </div>
+        <div class="care-note reveal">Use somente nas áreas indicadas e siga o manual do produto. Não utilize sobre pele lesionada ou irritada; interrompa o uso se houver desconforto.</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Compare antes de escolher</div>
+          <h2>Pinça, cera ou Lumelle?</h2>
+          <p>Cada método tem seu lugar. A Lumelle se destaca quando a prioridade é praticidade e retoque localizado em casa.</p>
+        </div>
+        <div class="compare-grid">
+          <article class="compare-card reveal">
+            <h3>Pinça</h3>
+            <p>Boa para um fio isolado, mas lenta para áreas maiores.</p>
+            <ul>
+              <li><svg class="icon"><use href="#i-check"/></svg> Remove um fio por vez</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Exige paciência e boa iluminação</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Pode incomodar ao puxar o fio</li>
+            </ul>
+          </article>
+          <article class="compare-card featured reveal">
+            <h3>Lumelle</h3>
+            <p>A caneta depiladora LED feita para retoques faciais rápidos, com luz e formato compacto.</p>
+            <ul>
+              <li><svg class="icon"><use href="#i-check"/></svg> Desliza sobre a área escolhida</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> LED ajuda a enxergar os fios</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Recarregável e fácil de transportar</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Sem preparo de cera ou agendamento</li>
+            </ul>
+          </article>
+          <article class="compare-card reveal">
+            <h3>Cera</h3>
+            <p>Remove vários fios de uma vez, mas pede preparo e técnica.</p>
+            <ul>
+              <li><svg class="icon"><use href="#i-check"/></svg> Precisa aquecer ou preparar o material</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Envolve puxão na retirada</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Pode deixar resíduos na pele</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="box-section">
+      <div class="wrap box-grid">
+        <div class="box-video-wrap reveal">
+          <video class="box-img" id="boxVideo" src="assets/a7.txt" poster="assets/a8.txt"
+                 autoplay muted loop playsinline preload="auto"
+                 aria-label="Vídeo real da Lumelle, caneta depiladora LED branca com detalhes rose gold, segurada na mão"></video>
+          <span class="box-video-tag">A Lumelle na mão, de perto</span>
+          <button class="sound-btn sound-btn-right" type="button" data-sound-btn="boxVideo" aria-pressed="false">
+            <svg class="icon"><use href="#i-volume-off"/></svg> <span>Ativar som</span>
+          </button>
+        </div>
+        <div class="reveal">
+          <div class="kicker">O que vem na caixa</div>
+          <h2>Tudo o que você precisa para começar.</h2>
+          <p style="color:var(--muted);font-size:1.05rem">Cada unidade acompanha os acessórios essenciais para usar, recarregar e manter a ponta limpa.</p>
+          <div class="box-list">
+            <div class="box-item"><span class="icon-wrap"><svg class="icon"><use href="#i-spark"/></svg></span><div><strong>1 Lumelle — Caneta Depiladora LED</strong><span>Branca com detalhes rose gold e tampa protetora.</span></div></div>
+            <div class="box-item"><span class="icon-wrap"><svg class="icon"><use href="#i-usb"/></svg></span><div><strong>1 cabo USB</strong><span>Para recarregar o aparelho quando necessário.</span></div></div>
+            <div class="box-item"><span class="icon-wrap"><svg class="icon"><use href="#i-brush"/></svg></span><div><strong>1 escovinha de limpeza</strong><span>Para remover os fiozinhos acumulados na ponta.</span></div></div>
+            <div class="box-item"><span class="icon-wrap"><svg class="icon"><use href="#i-box"/></svg></span><div><strong>Cor sortida</strong><span>A cor é enviada de forma sortida, conforme o checkout.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="avaliacoes">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Avaliações</div>
+          <h2>Avaliações de clientes</h2>
+          <p>Veja o que dizem as avaliações, com fotos e vídeos da caneta depiladora LED.</p>
+        </div>
+
+        <div class="reviews-summary reveal">
+          <div class="reviews-score">
+            <strong>4,8</strong>
+            <span class="review-stars review-stars-lg" role="img" aria-label="Nota média 4,8 de 5 estrelas">★★★★★</span>
+            <span>18 avaliações</span>
+          </div>
+          <div class="reviews-bars" aria-hidden="true">
+            <div class="reviews-bar"><span>5 ★</span><span class="reviews-bar-track"><span style="width:83%"></span></span><span>15</span></div>
+            <div class="reviews-bar"><span>4 ★</span><span class="reviews-bar-track"><span style="width:17%"></span></span><span>3</span></div>
+            <div class="reviews-bar"><span>3 ★</span><span class="reviews-bar-track"><span style="width:0%"></span></span><span>0</span></div>
+            <div class="reviews-bar"><span>2 ★</span><span class="reviews-bar-track"><span style="width:0%"></span></span><span>0</span></div>
+            <div class="reviews-bar"><span>1 ★</span><span class="reviews-bar-track"><span style="width:0%"></span></span><span>0</span></div>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid">
+          <article class="review-card">
+            <div class="review-media review-media-video">
+              <video data-review-video data-src="assets/a9.txt" poster="assets/a10.txt"
+                     muted loop playsinline preload="none" width="540" height="960"
+                     aria-label="Vídeo enviado na avaliação de Mariana mostrando a caneta depiladora LED"></video>
+              <span class="review-video-badge" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">M</span>
+                <div>
+                  <strong class="review-name">Mariana Oliveira</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Compra simples e entrega super rápida! Já conhecia a caneta depiladora e acho muito prática para remover aqueles pelinhos indesejados, principalmente na região da sobrancelha. Comprei algumas para presentear minhas amigas e todas adoraram! Recomendo muito o produto e o vendedor.</p>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-media">
+              <img src="assets/a11.txt" alt="Foto enviada na avaliação de Camila mostrando a caneta depiladora LED" width="540" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">C</span>
+                <div>
+                  <strong class="review-name">Camila Santos</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Chega de depilação demorada! O uso é muito simples e prático. Gostei bastante da minha compra, funciona sim e atende muito bem ao que promete. Recomendo!</p>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-media">
+              <img src="assets/a12.txt" alt="Foto enviada na avaliação de Fernanda mostrando a caneta depiladora LED" width="540" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">F</span>
+                <div>
+                  <strong class="review-name">Fernanda Oliveira</strong>
+                  <span class="review-stars" role="img" aria-label="4 de 5 estrelas">★★★★<span class="stars-off">★</span></span>
+                </div>
+              </div>
+              <p class="review-text">Não dói nada e é muito prática de usar! O material é bom e chegou rapidinho, tudo certinho. Meus pelos são um pouco mais grossos, então senti que poderia ter um pouquinho mais de potência. Vou deixar carregar completamente para testar novamente, mas já ajuda bastante na correria!</p>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-media review-media-video">
+              <video data-review-video data-src="assets/a13.txt" poster="assets/a14.txt"
+                     muted loop playsinline preload="none" width="540" height="960"
+                     aria-label="Vídeo enviado na avaliação de Juliana mostrando a caneta depiladora LED"></video>
+              <span class="review-video-badge" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">J</span>
+                <div>
+                  <strong class="review-name">Juliana Martins</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Produto parece ser muito bom! Já testei e está funcionando. Ainda vou usar melhor para avaliar o resultado, mas gostei da compra. Chegou tudo certinho e recomendo a loja!</p>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-media">
+              <img src="assets/a15.txt" alt="Foto enviada na avaliação de Patrícia mostrando a caneta depiladora LED" width="540" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">P</span>
+                <div>
+                  <strong class="review-name">Patrícia Almeida</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Gostei bastante do produto! Parece ser muito bom, tem material de qualidade e é superprático e fácil de usar. Ainda vou testar melhor, mas já gostei bastante da compra. Parece facilitar muito a rotina!</p>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-media">
+              <img src="assets/a16.txt" alt="Foto enviada na avaliação de Renata mostrando a caneta depiladora LED" width="540" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">R</span>
+                <div>
+                  <strong class="review-name">Renata Costa</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Adorei minha caneta depiladora LED! A depilação é rápida e indolor, muito fácil de usar e o material é de ótima qualidade. Achei ela muito bonita e eficiente. Chegou rapidinho, bem embalada e tudo certinho. Recomendo!</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media review-media-video">
+              <video data-review-video data-src="assets/a17.txt" poster="assets/a18.txt"
+                     muted loop playsinline preload="none" width="540" height="960"
+                     aria-label="Vídeo enviado na avaliação de Aline mostrando a caneta depiladora LED"></video>
+              <span class="review-video-badge" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">A</span>
+                <div>
+                  <strong class="review-name">Aline Ferreira</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Produto ótimo! A caneta depiladora funciona muito bem, é prática e fácil de usar. Chegou rapidinho e fiquei muito satisfeita com a compra. Recomendo!</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media">
+              <img src="assets/a19.txt" alt="Foto enviada na avaliação de Beatriz mostrando a caneta depiladora LED" width="540" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">B</span>
+                <div>
+                  <strong class="review-name">Beatriz Rodrigues</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Amei minha caneta depiladora LED! É muito fácil de usar, prática, rápida e não causa dor. Chegou antes do prazo previsto e veio tudo certinho. Podem comprar sem medo, vale muito a pena!</p>
+            </div>
+          </article>
+          <article class="review-card review-card-text" hidden data-review-extra>
+            
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">L</span>
+                <div>
+                  <strong class="review-name">Larissa Carvalho</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Achei o tamanho ótimo e muito fácil de manusear. Gostei da praticidade para cuidar dos pelinhos no dia a dia. Veio bem embalada e chegou dentro do prazo.</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media review-media-video">
+              <video data-review-video data-src="assets/a20.txt" poster="assets/a21.txt"
+                     muted loop playsinline preload="none" width="540" height="960"
+                     aria-label="Vídeo enviado na avaliação de Priscila mostrando a caneta depiladora LED"></video>
+              <span class="review-video-badge" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">P</span>
+                <div>
+                  <strong class="review-name">Priscila Mendes</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Gostei bastante! É leve, simples de usar e ocupa pouco espaço na nécessaire. Já deixei carregando para usar sempre que precisar. A compra chegou certinha.</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media">
+              <img src="assets/a22.txt" alt="Foto enviada na avaliação de Débora mostrando a caneta depiladora LED" width="540" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">D</span>
+                <div>
+                  <strong class="review-name">Débora Lima</strong>
+                  <span class="review-stars" role="img" aria-label="4 de 5 estrelas">★★★★<span class="stars-off">★</span></span>
+                </div>
+              </div>
+              <p class="review-text">Produto bonito e prático. Usei com calma e achei fácil de manusear. Para retoques rápidos é uma boa opção. Chegou bem embalado e sem problemas.</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media">
+              <img src="assets/a23.txt" alt="Foto enviada na avaliação de Carolina mostrando a caneta depiladora LED" width="540" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">C</span>
+                <div>
+                  <strong class="review-name">Carolina Ribeiro</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Muito prática para levar na bolsa e usar quando precisar fazer um retoque. O acabamento é bonito e o uso é simples. Fiquei satisfeita com a compra.</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media review-media-video">
+              <video data-review-video data-src="assets/a24.txt" poster="assets/a25.txt"
+                     muted loop playsinline preload="none" width="540" height="960"
+                     aria-label="Vídeo enviado na avaliação de Vanessa mostrando a caneta depiladora LED"></video>
+              <span class="review-video-badge" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">V</span>
+                <div>
+                  <strong class="review-name">Vanessa Rocha</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Recebi direitinho e gostei do produto. É compacto, fácil de segurar e parece ser bem útil na rotina. Vou continuar usando, mas minha primeira impressão foi ótima.</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media">
+              <img src="assets/a26.txt" alt="Foto enviada na avaliação de Amanda mostrando a caneta depiladora LED" width="72" height="127" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">A</span>
+                <div>
+                  <strong class="review-name">Amanda Ferreira</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Achei bem fácil de usar, não tem segredo. Gostei principalmente da praticidade para cuidar da sobrancelha e de outros pelinhos. Chegou rapidinho.</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media">
+              <img src="assets/a27.txt" alt="Foto enviada na avaliação de Sílvia mostrando a caneta depiladora LED" width="720" height="955" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">S</span>
+                <div>
+                  <strong class="review-name">Sílvia Martins</strong>
+                  <span class="review-stars" role="img" aria-label="4 de 5 estrelas">★★★★<span class="stars-off">★</span></span>
+                </div>
+              </div>
+              <p class="review-text">A caneta é bonita e parece ter um bom material. É simples de usar e ajuda nos retoques. Gostei da compra e a entrega foi tranquila.</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media review-media-video">
+              <video data-review-video data-src="assets/a28.txt" poster="assets/a29.txt"
+                     muted loop playsinline preload="none" width="540" height="960"
+                     aria-label="Vídeo enviado na avaliação de Natália mostrando a caneta depiladora LED"></video>
+              <span class="review-video-badge" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">N</span>
+                <div>
+                  <strong class="review-name">Natália Souza</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Adorei a praticidade! É pequena, leve e fácil de guardar. Para quem gosta de manter os retoques em dia, achei uma opção bem interessante. Chegou tudo certinho.</p>
+            </div>
+          </article>
+          <article class="review-card" hidden data-review-extra>
+            <div class="review-media">
+              <img src="assets/a30.txt" alt="Foto enviada na avaliação de Bianca mostrando a caneta depiladora LED" width="540" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">B</span>
+                <div>
+                  <strong class="review-name">Bianca Alves</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Produto conforme anunciado, veio bem embalado e chegou antes do esperado. O manuseio é simples e gostei bastante do tamanho. Recomendo conferir as instruções antes do primeiro uso.</p>
+            </div>
+          </article>
+          <article class="review-card review-card-text" hidden data-review-extra>
+            
+            <div class="review-body">
+              <div class="review-head">
+                <span class="review-avatar" aria-hidden="true">É</span>
+                <div>
+                  <strong class="review-name">Érica Nascimento</strong>
+                  <span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+                </div>
+              </div>
+              <p class="review-text">Gostei da minha compra! A caneta é prática, discreta e fácil de manusear. Achei uma boa opção para os cuidados do dia a dia. Entrega rápida e produto em perfeito estado.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews-more-wrap">
+          <button class="reviews-more" type="button" id="reviewsMore" aria-expanded="false" aria-controls="reviewsGrid">
+            Ver mais avaliações <span aria-hidden="true">▾</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer" id="oferta">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Oferta de Natal</div>
+          <h2>Sua Lumelle por R$ 97,00.</h2>
+          <p>Uma Lumelle — Caneta Depiladora LED para incluir na sua rotina ou presentear alguém especial.</p>
+        </div>
+
+        <div class="countdown reveal" aria-live="polite">
+          <strong>Campanha de Natal termina em</strong>
+          <div class="countdown-time" id="countdown">Calculando…</div>
+          <div>Condições válidas até 20/12/2026, enquanto durar a campanha.</div>
+        </div>
+
+        <article class="offer-card reveal" aria-label="Oferta: 1 Lumelle de R$ 111,55 por R$ 97,00">
+          <div class="offer-card-label">1 Lumelle — Caneta Depiladora LED</div>
+          <div class="offer-card-old">De <s>R$ 111,55</s> por</div>
+          <div class="offer-card-price">R$ 97,00</div>
+          <div class="offer-card-install">ou 12x de R$ 10,00 no cartão</div>
+          <div class="offer-card-pix">Também disponível no Pix. Frete fixo de R$ 19,90 calculado no checkout pelo CEP — total de R$ 116,90.</div>
+          <button class="btn" type="button" data-buy>Comprar agora <svg class="icon"><use href="#i-arrow"/></svg></button>
+          <p class="offer-color-note">Cor sortida: a cor é enviada de forma sortida, conforme o checkout.</p>
+        </article>
+
+        <div class="offer-assurance reveal">
+          <div><svg class="icon"><use href="#i-card"/></svg><strong>Pix ou cartão</strong><span>12x de R$ 10,00 no cartão</span></div>
+          <div><svg class="icon"><use href="#i-shield"/></svg><strong>7 dias de garantia</strong><span>Não ficou satisfeita? Solicite a devolução em até 7 dias, conforme as regras do checkout.</span></div>
+          <div><svg class="icon"><use href="#i-truck"/></svg><strong>Frete fixo de R$ 19,90</strong><span>Calculado no checkout pelo CEP · entrega em 3 a 6 dias úteis após o pagamento</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap guarantee-grid">
+        <div class="seal reveal" aria-label="Garantia de sete dias">
+          <div><strong>7</strong><span>dias de garantia</span></div>
+        </div>
+        <div class="guarantee-copy reveal">
+          <div class="kicker">Compra tranquila</div>
+          <h2>Receba, conheça o produto e decida com calma.</h2>
+          <p>Você tem 7 dias de garantia conforme as condições informadas no checkout. Se a sua Lumelle chegar com defeito ou não atender às suas expectativas dentro do prazo, solicite a troca ou devolução pelos canais da loja.</p>
+          <p>O pagamento é feito de forma antecipada no checkout, via Pix ou cartão de crédito. A entrega é em 3 a 6 dias úteis após o pagamento, e o rastreio é informado após a confirmação do pedido.</p>
+          <div class="payment-row">
+            <span class="payment-pill">Pix</span>
+            <span class="payment-pill">Cartão de crédito</span>
+            <span class="payment-pill">12x de R$ 10,00 no cartão</span>
+            <span class="payment-pill">Frete fixo de R$ 19,90</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="duvidas">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Perguntas frequentes</div>
+          <h2>Tire suas dúvidas antes de comprar.</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details>
+            <summary>Dói para usar? <span class="plus">+</span></summary>
+            <p>A Lumelle não puxa os fios pela raiz como a pinça ou a cera; ela corta os pelinhos rente à superfície. A sensação pode variar de pessoa para pessoa, por isso use com movimentos suaves, sem pressionar, e interrompa se houver desconforto.</p>
+          </details>
+          <details>
+            <summary>Quem tem pele sensível pode usar? <span class="plus">+</span></summary>
+            <p>Faça primeiro um teste em uma pequena área, com a pele limpa e seca. Evite usar sobre pele irritada, lesionada ou recém-exposta a outro procedimento. Siga o manual e interrompa o uso se surgir irritação.</p>
+          </details>
+          <details>
+            <summary>Como funciona a bateria? <span class="plus">+</span></summary>
+            <p>O aparelho é recarregável via USB e acompanha o cabo de recarga. Assim, você não precisa comprar pilhas descartáveis. Recarregue conforme as orientações do manual.</p>
+          </details>
+          <details>
+            <summary>Em quais áreas posso usar a Lumelle? <span class="plus">+</span></summary>
+            <p>Ela foi pensada para retoques faciais no buço, ao redor da sobrancelha, queixo, bochechas e ao redor dos lábios. Use somente nas áreas indicadas pelo fabricante.</p>
+          </details>
+          <details>
+            <summary>Como funciona o frete? <span class="plus">+</span></summary>
+            <p>O frete é fixo, de R$ 19,90, calculado no checkout pelo CEP. Com a Lumelle por R$ 97,00, o total fica R$ 116,90. A entrega é em 3 a 6 dias úteis após o pagamento, e o rastreio é enviado após a postagem.</p>
+          </details>
+          <details>
+            <summary>Quais são as formas de pagamento? <span class="plus">+</span></summary>
+            <p>Você pode pagar via Pix ou cartão de crédito no checkout. No cartão, a Lumelle sai em 12x de R$ 10,00, conforme as condições da operadora.</p>
+          </details>
+          <details>
+            <summary>E se eu não gostar da Lumelle? <span class="plus">+</span></summary>
+            <p>Você conta com 7 dias de garantia, conforme as condições da loja informadas no checkout. Guarde a embalagem e os acessórios e entre em contato pelos canais oficiais para solicitar troca ou devolução dentro do prazo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="gift">
+      <div class="wrap gift-grid">
+        <img class="gift-img reveal" src="assets/a31.txt" alt="Ilustração da Lumelle branca e rose gold ao lado de caixa de presente rosa em cenário de Natal" loading="lazy">
+        <div class="reveal">
+          <div class="kicker">Natal e Ano Novo</div>
+          <h2>Um presente útil, bonito e fácil de acertar.</h2>
+          <p>Para sua mãe, irmã, amiga — ou para você mesma. A Lumelle resolve o retoque em casa, sem precisar enfrentar shopping lotado.</p>
+          <p><strong style="color:#ffd9a8">De R$ 111,55 por R$ 97,00</strong>, ou 12x de R$ 10,00 no cartão. Também disponível no Pix, com garantia de 7 dias.</p>
+          <a class="btn" href="#oferta">Garantir minha Lumelle <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <strong>Lumelle — Caneta Depiladora LED</strong><br>
+      Imagens ilustrativas do produto. A experiência de uso pode variar; siga sempre o manual do fabricante.<br>
+      Oferta de Natal válida até 20/12/2026 ou enquanto durar a campanha.
+    </div>
+  </footer>
+
+  <div class="sticky-buy" id="stickyBuyBar" aria-label="Compra rápida">
+    <div class="sticky-price">
+      <strong>R$ 97,00</strong>
+      <small>12x de R$ 10,00</small>
+    </div>
+    <button class="btn" type="button" id="stickyBuy">Comprar agora <svg class="icon"><use href="#i-arrow"/></svg></button>
+  </div>
+
+  <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" type="button" id="modalClose" aria-label="Fechar">×</button>
+      <div class="modal-icon"><svg class="icon" style="width:32px;height:32px"><use href="#i-card"/></svg></div>
+      <h2 id="modalTitle">Checkout pendente de conexão</h2>
+      <p>Para concluir a compra, o link do checkout precisa ser inserido na configuração editável desta página.</p>
+      <div class="modal-summary" id="modalSummary">1 Lumelle — R$ 97,00 ou 12x de R$ 10,00 no cartão</div>
+      <button class="btn" type="button" id="modalOk">Entendi</button>
+    </div>
+  </div>
+
+  <div class="video-lightbox" id="videoLightbox" role="dialog" aria-modal="true" aria-labelledby="videoLightboxCaption" hidden>
+    <button class="video-lightbox-close" type="button" id="videoLightboxClose" aria-label="Fechar vídeo">×</button>
+    <figure class="video-lightbox-figure">
+      <video id="videoLightboxPlayer" controls playsinline preload="auto"></video>
+      <figcaption id="videoLightboxCaption">Vídeo da avaliação</figcaption>
+      <div class="video-lightbox-status" id="videoLightboxStatus" aria-live="polite"></div>
+    </figure>
+  </div>
+
+  <script>
+/* Assets externos (videos/imagens) carregados sob demanda */
+(function(){
+  var cache={};
+  window.__assetUrl=function(path){
+    if(!cache[path]){
+      cache[path]=fetch(path).then(function(r){return r.text();}).then(function(t){
+        var i=t.indexOf(','); var mime=(t.slice(0,i).match(/:(.*?);/)||[])[1]||'application/octet-stream';
+        var bin=atob(t.slice(i+1)); var arr=new Uint8Array(bin.length);
+        for(var j=0;j<bin.length;j++) arr[j]=bin.charCodeAt(j);
+        return URL.createObjectURL(new Blob([arr],{type:mime}));
+      });
+    }
+    return cache[path];
+  };
+  document.querySelectorAll('img[src^="assets/"]').forEach(function(el){
+    window.__assetUrl(el.getAttribute('src')).then(function(u){el.src=u;});
+  });
+  document.querySelectorAll('video[src^="assets/"]').forEach(function(el){
+    window.__assetUrl(el.getAttribute('src')).then(function(u){
+      el.src=u; el.load();
+      var p=el.play(); if(p&&p.catch)p.catch(function(){});
+    });
+  });
+  document.querySelectorAll('video[poster^="assets/"]').forEach(function(el){
+    window.__assetUrl(el.getAttribute('poster')).then(function(u){el.poster=u;});
+  });
+})();
+</script>
+<script>
+    /* ===== Caneta 3D interativa: gira sozinha, arrasta com o dedo, liga com LED + som ===== */
+    (function () {
+      var card = document.getElementById("pen3d");
+      var stage = document.getElementById("penStage");
+      var detailEl = document.getElementById("penDetail");
+      var powerBtn = document.getElementById("penPower");
+      var powerLabel = document.getElementById("penPowerLabel");
+      var chips = Array.prototype.slice.call(document.querySelectorAll("[data-pen-detail]"));
+      if (!card || !stage || !powerBtn) return;
+
+      var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var isOn = false;
+
+      var DETAILS = {
+        led:   { angle: -0.35, tilt: 0.24,  text: "A luz LED fica coladinha na ponta rose gold, pra você enxergar até os fiozinhos mais fininhos e clarinhos." },
+        botao: { angle: -0.5,  tilt: -0.02, text: "Um toque no botão rose gold e ela liga: LED aceso, motorzinho funcionando e a luzinha de status acende junto." },
+        usb:   { angle: 0.6,   tilt: -0.92, text: "Na base fica a entrada USB: recarrega com o cabo que acompanha o produto, sem pilha pra trocar." }
+      };
+
+      /* ---------- Som do motorzinho (WebAudio, só após o toque) ---------- */
+      var audioCtx = null, motorNodes = null;
+      function startMotorSound() {
+        try {
+          var AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          if (!audioCtx) audioCtx = new AC();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          stopMotorSound(true);
+
+          var master = audioCtx.createGain();
+          master.gain.setValueAtTime(0, audioCtx.currentTime);
+          master.gain.linearRampToValueAtTime(1, audioCtx.currentTime + 0.18);
+          master.connect(audioCtx.destination);
+
+          /* zumbido grave do motor */
+          var osc = audioCtx.createOscillator();
+          osc.type = "sawtooth";
+          osc.frequency.setValueAtTime(96, audioCtx.currentTime);
+          osc.frequency.exponentialRampToValueAtTime(128, audioCtx.currentTime + 0.22);
+          var oscFilter = audioCtx.createBiquadFilter();
+          oscFilter.type = "lowpass"; oscFilter.frequency.value = 430;
+          var oscGain = audioCtx.createGain(); oscGain.gain.value = 0.032;
+          osc.connect(oscFilter); oscFilter.connect(oscGain); oscGain.connect(master);
+
+          /* tremidinha do motor */
+          var lfo = audioCtx.createOscillator(); lfo.frequency.value = 26;
+          var lfoGain = audioCtx.createGain(); lfoGain.gain.value = 0.011;
+          lfo.connect(lfoGain); lfoGain.connect(oscGain.gain);
+
+          /* sopro/ruído da lâmina girando */
+          var len = audioCtx.sampleRate;
+          var buffer = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+          var data = buffer.getChannelData(0);
+          for (var i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+          var noise = audioCtx.createBufferSource();
+          noise.buffer = buffer; noise.loop = true;
+          var noiseFilter = audioCtx.createBiquadFilter();
+          noiseFilter.type = "bandpass"; noiseFilter.frequency.value = 1150; noiseFilter.Q.value = 0.7;
+          var noiseGain = audioCtx.createGain(); noiseGain.gain.value = 0.011;
+          noise.connect(noiseFilter); noiseFilter.connect(noiseGain); noiseGain.connect(master);
+
+          osc.start(); lfo.start(); noise.start();
+          motorNodes = { master: master, osc: osc, lfo: lfo, noise: noise };
+        } catch (e) { /* sem som, o resto continua funcionando */ }
+      }
+      function stopMotorSound(immediate) {
+        if (!motorNodes || !audioCtx) { motorNodes = null; return; }
+        var nodes = motorNodes; motorNodes = null;
+        var t = audioCtx.currentTime;
+        nodes.master.gain.cancelScheduledValues(t);
+        nodes.master.gain.setValueAtTime(nodes.master.gain.value, t);
+        nodes.master.gain.linearRampToValueAtTime(0, t + (immediate ? 0.03 : 0.2));
+        setTimeout(function () {
+          try { nodes.osc.stop(); nodes.lfo.stop(); nodes.noise.stop(); nodes.master.disconnect(); } catch (e) {}
+        }, immediate ? 80 : 280);
+      }
+      document.addEventListener("visibilitychange", function () {
+        if (!audioCtx) return;
+        if (document.hidden) audioCtx.suspend();
+        else if (isOn) audioCtx.resume();
+      });
+
+      /* ---------- Modelo 3D (carrega depois da página abrir, sem travar a primeira tela) ---------- */
+      var pen = null, penLoading = false, pendingDetail = null;
+      function initPen() {
+        if (pen) return;
+        try {
+          pen = buildPen();
+          if (pendingDetail) { pen.focusDetail(pendingDetail); pendingDetail = null; }
+        } catch (e) { card.classList.add("no-webgl"); }
+      }
+      function loadPen() {
+        if (pen || penLoading) return;
+        if (window.THREE) { initPen(); return; }
+        penLoading = true;
+        var s = document.createElement("script");
+        window.__assetUrl("assets/a32.txt").then(function(u){ s.src = u; });
+        s.async = true;
+        s.onload = function () { penLoading = false; initPen(); };
+        s.onerror = function () { penLoading = false; card.classList.add("no-webgl"); };
+        document.head.appendChild(s);
+      }
+      if ("IntersectionObserver" in window) {
+        var loadObserver = new IntersectionObserver(function (entries) {
+          if (entries[0].isIntersecting) { loadPen(); loadObserver.disconnect(); }
+        }, { rootMargin: "700px 0px" });
+        loadObserver.observe(card);
+      } else {
+        setTimeout(loadPen, 600);
+      }
+
+      function canvasTexture(w, h, draw) {
+        var c = document.createElement("canvas"); c.width = w; c.height = h;
+        draw(c.getContext("2d"), w, h);
+        var tex = new THREE.CanvasTexture(c);
+        if ("colorSpace" in tex && THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace;
+        return tex;
+      }
+
+      function buildPen() {
+        if (!window.THREE) throw new Error("three.js indisponível");
+        var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        if ("outputColorSpace" in renderer && THREE.SRGBColorSpace) renderer.outputColorSpace = THREE.SRGBColorSpace;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.06;
+        stage.appendChild(renderer.domElement);
+        renderer.domElement.setAttribute("aria-hidden", "true");
+
+        var scene = new THREE.Scene();
+        var camera = new THREE.PerspectiveCamera(38, 1, 0.1, 60);
+        camera.position.set(0, 0.18, 6.3);
+        camera.lookAt(0, 0, 0);
+
+        try {
+          var pmrem = new THREE.PMREMGenerator(renderer);
+          scene.environment = pmrem.fromScene(new THREE.RoomEnvironment(renderer), 0.04).texture;
+        } catch (e) { /* segue só com as luzes abaixo */ }
+
+        scene.add(new THREE.HemisphereLight(0xfff2e8, 0x57172b, 0.85));
+        var key = new THREE.DirectionalLight(0xffffff, 1.5);
+        key.position.set(3.5, 4.5, 5); scene.add(key);
+        var rim = new THREE.DirectionalLight(0xffd9a8, 1.1);
+        rim.position.set(-4, 2, -3.5); scene.add(rim);
+
+        var whiteMat = new THREE.MeshPhysicalMaterial({
+          color: 0xfdf6f2, roughness: 0.27, metalness: 0.0,
+          clearcoat: 0.65, clearcoatRoughness: 0.3, envMapIntensity: 0.85
+        });
+        var roseMat = new THREE.MeshStandardMaterial({
+          color: 0xd99a86, roughness: 0.26, metalness: 0.95, envMapIntensity: 1.15
+        });
+        var roseDarkMat = new THREE.MeshStandardMaterial({
+          color: 0xb76e79, roughness: 0.32, metalness: 0.9, envMapIntensity: 1.0
+        });
+        var steelMat = new THREE.MeshStandardMaterial({
+          color: 0xd8d3d6, roughness: 0.22, metalness: 1.0, envMapIntensity: 1.2
+        });
+        var darkMat = new THREE.MeshStandardMaterial({ color: 0x2a1a1f, roughness: 0.55, metalness: 0.2 });
+
+        var floatGroup = new THREE.Group();   /* inclinação + flutuação */
+        var spinGroup = new THREE.Group();    /* giro no eixo da caneta */
+        var body = new THREE.Group();         /* peças, centradas */
+        body.position.y = -0.08;
+        spinGroup.add(body); floatGroup.add(spinGroup); scene.add(floatGroup);
+        floatGroup.rotation.z = -0.30;
+
+        function lathe(points, mat) {
+          var pts = points.map(function (p) { return new THREE.Vector2(p[0], p[1]); });
+          return new THREE.Mesh(new THREE.LatheGeometry(pts, 72), mat);
+        }
+
+        /* corpo branco */
+        body.add(lathe([
+          [0.001, -1.86], [0.17, -1.85], [0.29, -1.79], [0.355, -1.64], [0.383, -1.32],
+          [0.39, -0.6], [0.386, 0.1], [0.372, 0.6], [0.347, 0.92], [0.312, 1.08], [0.272, 1.16]
+        ], whiteMat));
+
+        /* anel rose gold no pescoço + cabeça da ponta */
+        var neck = new THREE.Mesh(new THREE.CylinderGeometry(0.272, 0.315, 0.2, 72), roseMat);
+        neck.position.y = 1.23; body.add(neck);
+        body.add(lathe([
+          [0.262, 1.3], [0.252, 1.48], [0.218, 1.68], [0.172, 1.82], [0.146, 1.9], [0.001, 1.905]
+        ], roseMat));
+
+        /* lâmina metálica com dentinhos */
+        var blade = new THREE.Mesh(new THREE.CylinderGeometry(0.132, 0.146, 0.1, 48), steelMat);
+        blade.position.y = 1.945; body.add(blade);
+        var bladeTop = new THREE.Mesh(new THREE.CylinderGeometry(0.088, 0.088, 0.022, 40), darkMat);
+        bladeTop.position.y = 1.998; body.add(bladeTop);
+        for (var i = 0; i < 16; i++) {
+          var a = (i / 16) * Math.PI * 2;
+          var tooth = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.045, 0.02), steelMat);
+          tooth.position.set(Math.cos(a) * 0.124, 2.005, Math.sin(a) * 0.124);
+          tooth.rotation.y = -a;
+          body.add(tooth);
+        }
+
+        /* LED na frente da ponta */
+        var bezel = new THREE.Mesh(new THREE.TorusGeometry(0.056, 0.015, 20, 40), roseDarkMat);
+        bezel.position.set(0, 1.42, 0.24); body.add(bezel);
+        var ledMat = new THREE.MeshStandardMaterial({
+          color: 0xfff3d6, emissive: 0xffc46b, emissiveIntensity: 0.15, roughness: 0.35
+        });
+        var led = new THREE.Mesh(new THREE.SphereGeometry(0.043, 28, 20), ledMat);
+        led.scale.z = 0.62; led.position.set(0, 1.42, 0.248); body.add(led);
+
+        var glowTex = canvasTexture(256, 256, function (ctx, w, h) {
+          var g = ctx.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, w / 2);
+          g.addColorStop(0, "rgba(255,226,160,1)");
+          g.addColorStop(0.35, "rgba(255,196,107,.55)");
+          g.addColorStop(1, "rgba(255,196,107,0)");
+          ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+        });
+        var glowMat = new THREE.SpriteMaterial({
+          map: glowTex, transparent: true, opacity: 0, depthWrite: false,
+          blending: THREE.AdditiveBlending
+        });
+        var glow = new THREE.Sprite(glowMat);
+        glow.scale.set(1.05, 1.05, 1); glow.position.set(0, 1.42, 0.34);
+        body.add(glow);
+        var ledLight = new THREE.PointLight(0xffc46b, 0, 3.4);
+        ledLight.position.set(0, 1.5, 0.65); body.add(ledLight);
+
+        /* botão liga/desliga rose gold com símbolo */
+        var button = new THREE.Mesh(new THREE.SphereGeometry(1, 40, 28), roseMat);
+        button.scale.set(0.105, 0.185, 0.05); button.position.set(0, 0.28, 0.368);
+        body.add(button);
+        var powerTex = canvasTexture(160, 160, function (ctx) {
+          ctx.strokeStyle = "rgba(87,23,43,.92)"; ctx.lineWidth = 13; ctx.lineCap = "round";
+          ctx.beginPath(); ctx.arc(80, 88, 46, -Math.PI * 0.32, Math.PI * 1.32); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(80, 26); ctx.lineTo(80, 82); ctx.stroke();
+        });
+        var powerIcon = new THREE.Mesh(
+          new THREE.PlaneGeometry(0.125, 0.125),
+          new THREE.MeshBasicMaterial({ map: powerTex, transparent: true, depthWrite: false })
+        );
+        powerIcon.position.set(0, 0.28, 0.422); powerIcon.renderOrder = 2; body.add(powerIcon);
+
+        /* luzinha de status */
+        var statusMat = new THREE.MeshStandardMaterial({
+          color: 0xcfc4c8, emissive: 0x51cf8a, emissiveIntensity: 0, roughness: 0.4
+        });
+        var statusDot = new THREE.Mesh(new THREE.SphereGeometry(0.03, 24, 18), statusMat);
+        statusDot.scale.z = 0.6; statusDot.position.set(0, -0.04, 0.388); body.add(statusDot);
+
+        /* anéis de pegada + nome impresso no corpo */
+        [-0.4, -0.53].forEach(function (y) {
+          var ring = new THREE.Mesh(new THREE.TorusGeometry(0.39, 0.009, 14, 72), roseMat);
+          ring.rotation.x = Math.PI / 2; ring.position.y = y; body.add(ring);
+        });
+        var labelTex = canvasTexture(160, 640, function (ctx, w, h) {
+          ctx.clearRect(0, 0, w, h);
+          ctx.fillStyle = "rgba(142,47,70,.85)";
+          ctx.font = "800 52px Manrope, sans-serif";
+          ctx.textAlign = "center"; ctx.textBaseline = "middle";
+          ctx.save(); ctx.translate(w / 2, h / 2); ctx.rotate(-Math.PI / 2);
+          ctx.fillText("L U M E L L E", 0, 0); ctx.restore();
+        });
+        var label = new THREE.Mesh(
+          new THREE.PlaneGeometry(0.2, 0.85),
+          new THREE.MeshBasicMaterial({ map: labelTex, transparent: true, depthWrite: false })
+        );
+        label.position.set(0, -1.06, 0.388); label.renderOrder = 2; body.add(label);
+
+        /* entrada USB na base */
+        var usbPlate = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.055, 0.14), darkMat);
+        usbPlate.position.y = -1.852; body.add(usbPlate);
+        var usbTongue = new THREE.Mesh(
+          new THREE.BoxGeometry(0.19, 0.06, 0.05),
+          new THREE.MeshStandardMaterial({ color: 0x8d7f86, roughness: 0.5, metalness: 0.4 })
+        );
+        usbTongue.position.y = -1.858; body.add(usbTongue);
+        var baseRing = new THREE.Mesh(new THREE.TorusGeometry(0.235, 0.02, 16, 56), roseMat);
+        baseRing.rotation.x = Math.PI / 2; baseRing.position.y = -1.8; body.add(baseRing);
+
+        /* brilhinhos ao redor + sombra suave embaixo */
+        var sparkTex = canvasTexture(64, 64, function (ctx, w, h) {
+          var g = ctx.createRadialGradient(32, 32, 0, 32, 32, 32);
+          g.addColorStop(0, "rgba(255,233,201,1)");
+          g.addColorStop(1, "rgba(255,233,201,0)");
+          ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+        });
+        var sparkGeo = new THREE.BufferGeometry();
+        var pos = [];
+        for (var s = 0; s < 80; s++) {
+          var ang = s * 2.39996, rad = 1.15 + ((s * 37) % 100) / 100 * 1.5;
+          pos.push(Math.cos(ang) * rad, -2 + ((s * 53) % 100) / 100 * 4.1, Math.sin(ang) * rad - 0.7);
+        }
+        sparkGeo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+        var sparks = new THREE.Points(sparkGeo, new THREE.PointsMaterial({
+          map: sparkTex, size: 0.075, transparent: true, opacity: 0.75,
+          depthWrite: false, blending: THREE.AdditiveBlending
+        }));
+        scene.add(sparks);
+
+        var shadowTex = canvasTexture(256, 256, function (ctx, w, h) {
+          var g = ctx.createRadialGradient(128, 128, 0, 128, 128, 128);
+          g.addColorStop(0, "rgba(20,4,10,.55)");
+          g.addColorStop(0.6, "rgba(20,4,10,.25)");
+          g.addColorStop(1, "rgba(20,4,10,0)");
+          ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+        });
+        var shadow = new THREE.Mesh(
+          new THREE.PlaneGeometry(2.9, 1.15),
+          new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false })
+        );
+        shadow.rotation.x = -Math.PI / 2; shadow.position.y = -2.22; scene.add(shadow);
+
+        /* estado da interação */
+        var rotY = -0.55, tiltX = 0.08, velY = 0;
+        var targetRotY = null, targetTiltX = null;
+        var dragging = false, lastX = 0, lastY = 0;
+        var resumeAt = 0, glowLevel = 0, visible = true, rafId = null;
+        var startTime = performance.now(), lastTime = startTime;
+
+        function resize() {
+          var w = stage.clientWidth, h = stage.clientHeight;
+          if (!w || !h) return;
+          renderer.setSize(w, h, false);
+          camera.aspect = w / h;
+          camera.position.z = camera.aspect >= 1.25 ? 5.9 : (camera.aspect >= 0.92 ? 6.35 : 7.0);
+          camera.updateProjectionMatrix();
+        }
+        resize();
+        if ("ResizeObserver" in window) new ResizeObserver(resize).observe(stage);
+        window.addEventListener("resize", resize);
+
+        function frame() {
+          rafId = null;
+          if (!visible) return;
+          var now = performance.now();
+          var dt = Math.min((now - lastTime) / 1000, 0.05);
+          lastTime = now;
+          var t = (now - startTime) / 1000;
+
+          if (targetRotY !== null) {
+            rotY += (targetRotY - rotY) * Math.min(1, dt * 4.6);
+            if (Math.abs(targetRotY - rotY) < 0.002) { rotY = targetRotY; targetRotY = null; }
+          } else if (!dragging) {
+            if (Math.abs(velY) > 0.0004) { rotY += velY * dt * 60; velY *= Math.exp(-3.2 * dt); }
+            else if (!reducedMotion && now > resumeAt) rotY += dt * 0.55;
+          }
+          if (targetTiltX !== null) {
+            tiltX += (targetTiltX - tiltX) * Math.min(1, dt * 4.6);
+            if (Math.abs(targetTiltX - tiltX) < 0.002) { tiltX = targetTiltX; targetTiltX = null; }
+          } else if (!dragging && now > resumeAt + 1600) {
+            tiltX += (0.08 - tiltX) * Math.min(1, dt * 1.6);
+          }
+
+          spinGroup.rotation.y = rotY;
+          floatGroup.rotation.x = tiltX;
+          floatGroup.position.y = reducedMotion ? 0 : Math.sin(t * 1.35) * 0.055;
+          if (isOn) { /* tremidinha do motor ligado */
+            floatGroup.position.x = Math.sin(t * 88) * 0.006;
+            floatGroup.rotation.z = -0.30 + Math.sin(t * 97) * 0.0028;
+          } else {
+            floatGroup.position.x = 0;
+            floatGroup.rotation.z = -0.30;
+          }
+          sparks.rotation.y = t * 0.05;
+
+          glowLevel += ((isOn ? 1 : 0) - glowLevel) * Math.min(1, dt * 7);
+          ledMat.emissiveIntensity = 0.15 + glowLevel * 2.7;
+          glowMat.opacity = glowLevel * 0.9;
+          ledLight.intensity = glowLevel * 2.4;
+          statusMat.emissiveIntensity = glowLevel * 1.8;
+
+          renderer.render(scene, camera);
+          rafId = requestAnimationFrame(frame);
+        }
+        function play() {
+          if (visible && rafId === null) { lastTime = performance.now(); rafId = requestAnimationFrame(frame); }
+        }
+        if ("IntersectionObserver" in window) {
+          new IntersectionObserver(function (entries) {
+            visible = entries[0].isIntersecting;
+            if (visible) play();
+          }, { threshold: 0.04 }).observe(stage);
+        }
+        play();
+
+        /* arrastar: horizontal gira; vertical continua rolando a página (touch-action: pan-y) */
+        stage.addEventListener("pointerdown", function (e) {
+          dragging = true; lastX = e.clientX; lastY = e.clientY; velY = 0;
+          targetRotY = null; targetTiltX = null;
+          clearChips();
+          try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+        });
+        stage.addEventListener("pointermove", function (e) {
+          if (!dragging) return;
+          var dx = e.clientX - lastX, dy = e.clientY - lastY;
+          lastX = e.clientX; lastY = e.clientY;
+          rotY += dx * 0.013;
+          velY = dx * 0.013;
+          if (e.pointerType === "mouse") {
+            tiltX = Math.max(-0.95, Math.min(0.55, tiltX + dy * 0.005));
+          }
+        });
+        function endDrag() {
+          if (!dragging) return;
+          dragging = false;
+          resumeAt = performance.now() + 2600;
+        }
+        stage.addEventListener("pointerup", endDrag);
+        stage.addEventListener("pointercancel", endDrag);
+        stage.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+            e.preventDefault();
+            targetRotY = null; clearChips();
+            rotY += (e.key === "ArrowRight" ? 0.5 : -0.5);
+            resumeAt = performance.now() + 2600;
+          }
+        });
+
+        return {
+          focusDetail: function (d) {
+            var turns = Math.round((rotY - d.angle) / (Math.PI * 2));
+            targetRotY = d.angle + turns * Math.PI * 2;
+            targetTiltX = d.tilt;
+            velY = 0;
+            resumeAt = performance.now() + 4200;
+          }
+        };
+      }
+
+      function clearChips() {
+        chips.forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var d = DETAILS[chip.getAttribute("data-pen-detail")];
+          if (!d) return;
+          clearChips();
+          chip.setAttribute("aria-pressed", "true");
+          detailEl.textContent = d.text;
+          if (pen) pen.focusDetail(d);
+          else { pendingDetail = d; loadPen(); }
+        });
+      });
+
+      powerBtn.addEventListener("click", function () {
+        isOn = !isOn;
+        card.classList.toggle("is-on", isOn);
+        powerBtn.setAttribute("aria-pressed", isOn ? "true" : "false");
+        powerLabel.textContent = isOn ? "Desligar a Lumelle" : "Ligar a Lumelle";
+        detailEl.textContent = isOn
+          ? "Pronto: LED aceso, motorzinho ligado e ela tremendo de leve na sua mão. Arraste pra ver a ponta brilhando de todos os ângulos."
+          : "Desligada. Arraste pra girar, toque num detalhe ou ligue de novo pra ouvir o motorzinho.";
+        if (navigator.vibrate) navigator.vibrate(isOn ? [55, 40, 55] : 35);
+        if (isOn) startMotorSound(); else stopMotorSound(false);
+      });
+    })();
+  </script>
+  <script>
+    /*
+      ============================================================
+      EDITAR AQUI: LINK DE CHECKOUT
+      Cole o link real de pagamento entre as aspas.
+      Exemplo: "https://seu-checkout.com/lumelle"
+      ============================================================
+    */
+    var CHECKOUT_LINK = "https://pay.kaiross.com.br/Ucu8Fbd9BBAJ";
+
+    var modal = document.getElementById("checkoutModal");
+
+    function openCheckout() {
+      if (CHECKOUT_LINK && /^https?:\/\//i.test(CHECKOUT_LINK)) {
+        window.location.href = CHECKOUT_LINK;
+        return;
+      }
+      modal.classList.add("open");
+      document.getElementById("modalOk").focus();
+    }
+
+    document.querySelectorAll("[data-buy]").forEach(function(button) {
+      button.addEventListener("click", openCheckout);
+    });
+    document.getElementById("stickyBuy").addEventListener("click", openCheckout);
+
+    var stickyBuyBar = document.getElementById("stickyBuyBar");
+    function updateStickyBuy() {
+      stickyBuyBar.classList.toggle("show", window.scrollY > 620);
+    }
+    window.addEventListener("scroll", updateStickyBuy, { passive: true });
+    updateStickyBuy();
+
+    function closeModal() { modal.classList.remove("open"); }
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    document.getElementById("modalOk").addEventListener("click", closeModal);
+    modal.addEventListener("click", function(event) { if (event.target === modal) closeModal(); });
+    document.addEventListener("keydown", function(event) { if (event.key === "Escape") closeModal(); });
+
+    var countdownEl = document.getElementById("countdown");
+    var deadline = Date.parse("2026-12-20T23:59:59-03:00");
+    function updateCountdown() {
+      var diff = deadline - Date.now();
+      if (diff <= 0) {
+        countdownEl.textContent = "Últimas condições da campanha";
+        return;
+      }
+      var days = Math.floor(diff / 86400000);
+      var hours = Math.floor(diff % 86400000 / 3600000);
+      var minutes = Math.floor(diff % 3600000 / 60000);
+      var seconds = Math.floor(diff % 60000 / 1000);
+      countdownEl.textContent = days + "d " + String(hours).padStart(2, "0") + "h " +
+        String(minutes).padStart(2, "0") + "m " + String(seconds).padStart(2, "0") + "s";
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    /*
+      Vídeos — autoplay sem precisar apertar nada:
+      os três começam sozinhos (mudos) assim que entram na tela ao rolar e
+      pausam ao sair. iOS/Android bloqueiam autoplay COM som sem interação,
+      então no PRIMEIRO toque/clique em qualquer lugar da página o som liga
+      automaticamente no vídeo que estiver visível — e acompanha a rolagem
+      pros próximos vídeos. O botão "Ativar som"/"Silenciar" de cada vídeo
+      (ou tocar no próprio vídeo) continua como controle manual.
+    */
+    var pageVideos = ["heroVideo", "proofVideo", "boxVideo"]
+      .map(function(id) { return document.getElementById(id); })
+      .filter(Boolean);
+    var soundUnlocked = false; /* primeiro toque na página já liberou o som */
+    var soundWanted = false;   /* som deve tocar no vídeo visível */
+    var unlockAt = 0;
+    var visibleRatios = {};
+
+    function mostVisibleVideo() {
+      var best = null, bestRatio = 0.14;
+      pageVideos.forEach(function(video) {
+        var ratio = visibleRatios[video.id] || 0;
+        if (ratio > bestRatio) { bestRatio = ratio; best = video; }
+      });
+      return best;
+    }
+
+    function syncSoundButtons() {
+      document.querySelectorAll("[data-sound-btn]").forEach(function(btn) {
+        var video = document.getElementById(btn.getAttribute("data-sound-btn"));
+        if (!video) return;
+        btn.setAttribute("aria-pressed", video.muted ? "false" : "true");
+        btn.querySelector("span").textContent = video.muted ? "Ativar som" : "Silenciar";
+        btn.querySelector("use").setAttribute("href", video.muted ? "#i-volume-off" : "#i-volume");
+      });
+    }
+
+    function playVideo(video) {
+      var promise = video.play();
+      if (promise && promise.catch) {
+        promise.catch(function() {
+          /* Se o som ainda estiver bloqueado, não trava: volta pro mudo e toca. */
+          if (!video.muted) {
+            video.muted = true;
+            syncSoundButtons();
+            var retry = video.play();
+            if (retry && retry.catch) retry.catch(function() {});
+          }
+        });
+      }
+    }
+
+    function ensurePlaying(video) {
+      var active = mostVisibleVideo();
+      pageVideos.forEach(function(other) {
+        if (other !== video && other !== active) other.muted = true;
+      });
+      /* muted setado via JS antes do play(): exigência do iOS Safari pro autoplay */
+      video.muted = !(soundWanted && video === active);
+      playVideo(video);
+      syncSoundButtons();
+    }
+
+    function toggleSound(video) {
+      soundUnlocked = true;
+      if (video.muted) {
+        soundWanted = true;
+        pageVideos.forEach(function(other) { if (other !== video) other.muted = true; });
+        video.muted = false;
+        playVideo(video);
+      } else {
+        soundWanted = false;
+        pageVideos.forEach(function(other) { other.muted = true; });
+      }
+      syncSoundButtons();
+    }
+
+    /* Primeiro toque/clique em qualquer lugar: liga o som no vídeo visível. */
+    function unlockSound(event) {
+      if (soundUnlocked) return;
+      if (event.target && event.target.closest && event.target.closest("[data-sound-btn]")) return;
+      soundUnlocked = true;
+      soundWanted = true;
+      unlockAt = Date.now();
+      var active = mostVisibleVideo();
+      if (active) ensurePlaying(active);
+      syncSoundButtons();
+    }
+    ["pointerdown", "touchend", "click"].forEach(function(type) {
+      document.addEventListener(type, unlockSound, { passive: true });
+    });
+
+    pageVideos.forEach(function(video) {
+      video.muted = true;
+      video.defaultMuted = true;
+      video.setAttribute("muted", "");
+      video.setAttribute("playsinline", "");
+      video.setAttribute("webkit-playsinline", "");
+      video.loop = true;
+      video.controls = false;
+      visibleRatios[video.id] = 0;
+      /* Se o play foi pedido antes de carregar, tenta de novo quando der. */
+      video.addEventListener("canplay", function() {
+        if ((visibleRatios[video.id] || 0) >= 0.15 && video.paused) ensurePlaying(video);
+      });
+      video.addEventListener("click", function() {
+        if (Date.now() - unlockAt < 600) return; /* foi o toque que ligou o som */
+        toggleSound(video);
+      });
+    });
+
+    document.querySelectorAll("[data-sound-btn]").forEach(function(btn) {
+      btn.addEventListener("click", function() {
+        var video = document.getElementById(btn.getAttribute("data-sound-btn"));
+        if (video) toggleSound(video);
+      });
+    });
+
+    if ("IntersectionObserver" in window) {
+      /* Começa a carregar um pouco antes de aparecer, pra já entrar tocando. */
+      var preloadObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting && entry.target.preload !== "auto") {
+            entry.target.preload = "auto";
+          }
+        });
+      }, { rootMargin: "700px 0px" });
+      /* Entrou na tela: toca. Saiu: pausa. */
+      var playObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          visibleRatios[entry.target.id] = entry.isIntersecting ? entry.intersectionRatio : 0;
+        });
+        pageVideos.forEach(function(video) {
+          if ((visibleRatios[video.id] || 0) >= 0.15) ensurePlaying(video);
+          else if (!video.paused) video.pause();
+        });
+        syncSoundButtons();
+      }, { threshold: [0, 0.15, 0.35, 0.6] });
+      pageVideos.forEach(function(video) {
+        preloadObserver.observe(video);
+        playObserver.observe(video);
+      });
+    } else {
+      pageVideos.forEach(function(video) {
+        visibleRatios[video.id] = 1;
+        ensurePlaying(video);
+      });
+    }
+
+    document.addEventListener("visibilitychange", function() {
+      if (document.hidden) return;
+      var active = mostVisibleVideo();
+      if (active && active.paused) ensurePlaying(active);
+    });
+
+
+    /*
+      Avaliações: botão "Ver mais" revela as 12 restantes.
+      Vídeos das avaliações carregam só perto da tela (data-src + preload none)
+      e tocam sozinhos (mudos, em loop) ao entrar na tela, como prévia.
+      TOCAR numa miniatura ABRE o vídeo grande no player (com som e controles
+      nativos de play/pausa/volume) — antes o toque só ligava/desligava o som
+      na miniaturinha, sem nenhum sinal visual, e parecia que não abria nada.
+    */
+    (function () {
+      var moreBtn = document.getElementById("reviewsMore");
+      var extras = Array.prototype.slice.call(document.querySelectorAll("[data-review-extra]"));
+      if (moreBtn && extras.length) {
+        moreBtn.addEventListener("click", function () {
+          var expand = moreBtn.getAttribute("aria-expanded") !== "true";
+          extras.forEach(function (card) { card.hidden = !expand; });
+          moreBtn.setAttribute("aria-expanded", expand ? "true" : "false");
+          moreBtn.innerHTML = expand
+            ? 'Ver menos avaliações <span aria-hidden="true">▴</span>'
+            : 'Ver mais avaliações <span aria-hidden="true">▾</span>';
+          if (!expand) {
+            document.getElementById("avaliacoes").scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      }
+
+      var reviewVideos = Array.prototype.slice.call(document.querySelectorAll("[data-review-video]"));
+      if (!reviewVideos.length) return;
+      var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function loadVideo(video) {
+        if (!video.src && video.getAttribute("data-src")) {
+          video.preload = "auto";
+          var ds = video.getAttribute("data-src");
+          if (ds.indexOf("assets/") === 0 && window.__assetUrl) {
+            window.__assetUrl(ds).then(function (u) {
+              if (!video.src) { video.src = u; video.load(); }
+              var r = video.getBoundingClientRect();
+              if (r.bottom > 0 && r.top < window.innerHeight && !reduced) playMuted(video);
+            });
+          } else {
+            video.src = ds;
+            video.load();
+          }
+        }
+      }
+
+      /* ----- Player grande (lightbox) dos vídeos das avaliações ----- */
+      var lightbox = document.getElementById("videoLightbox");
+      var player = document.getElementById("videoLightboxPlayer");
+      var lightboxCaption = document.getElementById("videoLightboxCaption");
+      var lightboxStatus = document.getElementById("videoLightboxStatus");
+      var lightboxClose = document.getElementById("videoLightboxClose");
+      var lastTrigger = null;
+
+      function openLightbox(video, trigger) {
+        if (!lightbox || !player) return;
+        var card = video.closest(".review-card");
+        var nameEl = card ? card.querySelector(".review-name") : null;
+        var src = video.src || video.getAttribute("data-src");
+        lastTrigger = trigger || video;
+        lightboxCaption.textContent = nameEl
+          ? "Vídeo da avaliação de " + nameEl.textContent.trim()
+          : "Vídeo da avaliação";
+        lightboxStatus.textContent = "Carregando vídeo…";
+        /* Pausa tudo que estiver tocando atrás, pra não misturar os sons. */
+        Array.prototype.forEach.call(document.querySelectorAll("video"), function (other) {
+          if (other !== player && !other.paused) other.pause();
+        });
+        var pendingAsset = src && src.indexOf("assets/") === 0 && window.__assetUrl;
+        if (pendingAsset) {
+          window.__assetUrl(src).then(function (u) {
+            player.setAttribute("src", u);
+            if (video.getAttribute("poster") && video.getAttribute("poster").indexOf("assets/") !== 0) player.setAttribute("poster", video.getAttribute("poster"));
+            player.load();
+            player.muted = false; player.volume = 1;
+            var pp = player.play();
+            if (pp && pp.catch) pp.catch(function () {
+              player.muted = true;
+              lightboxStatus.textContent = "Toque no alto-falante do vídeo para ouvir o som.";
+              var rr = player.play(); if (rr && rr.catch) rr.catch(function(){});
+            });
+          });
+        } else if (player.getAttribute("src") !== src) {
+          player.setAttribute("src", src);
+          if (video.getAttribute("poster")) player.setAttribute("poster", video.getAttribute("poster"));
+          player.load();
+        }
+        /* Continua de onde a prévia estava, quando já tinha carregado. */
+        if (video.currentTime > 0.2 && isFinite(video.currentTime)) {
+          try { player.currentTime = video.currentTime; } catch (e) {}
+        }
+        player.muted = false;
+        player.volume = 1;
+        lightbox.hidden = false;
+        lightbox.classList.add("open");
+        document.body.style.overflow = "hidden";
+        /* Play dentro do gesto do toque: é o que o iOS/Android exige pro som. */
+        var p = pendingAsset ? null : player.play();
+        if (p && p.catch) {
+          p.catch(function () {
+            player.muted = true;
+            lightboxStatus.textContent = "Toque no alto-falante do vídeo para ouvir o som.";
+            var retry = player.play();
+            if (retry && retry.catch) retry.catch(function () {
+              lightboxStatus.textContent = "Toque no botão de play do vídeo para assistir.";
+            });
+          });
+        }
+        lightboxClose.focus();
+      }
+
+      function closeLightbox() {
+        if (!lightbox || lightbox.hidden) return;
+        player.pause();
+        lightbox.classList.remove("open");
+        lightbox.hidden = true;
+        document.body.style.overflow = "";
+        /* Retoma as prévias mudas que estão na tela. */
+        reviewVideos.forEach(function (video) {
+          var r = video.getBoundingClientRect();
+          if (r.bottom > 0 && r.top < window.innerHeight && !reduced) playMuted(video);
+        });
+        if (lastTrigger && lastTrigger.focus) lastTrigger.focus();
+      }
+
+      if (lightbox && player) {
+        lightboxClose.addEventListener("click", closeLightbox);
+        lightbox.addEventListener("click", function (event) {
+          if (event.target === lightbox) closeLightbox();
+        });
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") closeLightbox();
+        });
+        player.addEventListener("playing", function () {
+          if (lightboxStatus.textContent === "Carregando vídeo…") lightboxStatus.textContent = "";
+        });
+        player.addEventListener("error", function () {
+          lightboxStatus.textContent = "Não foi possível carregar o vídeo. Feche e toque de novo para tentar.";
+        }, true);
+      }
+      function playMuted(video) {
+        loadVideo(video);
+        if (!video.muted) return; /* som ligado manualmente: não mexe */
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+      }
+
+      reviewVideos.forEach(function (video) {
+        video.muted = true;
+        video.defaultMuted = true;
+        video.setAttribute("muted", "");
+        video.setAttribute("playsinline", "");
+        video.setAttribute("webkit-playsinline", "");
+        video.loop = true;
+        video.controls = false;
+        /* O toque é na miniatura inteira (não só no <video>), e ABRE o player. */
+        var trigger = video.closest(".review-media-video") || video;
+        var card = video.closest(".review-card");
+        var nameEl = card ? card.querySelector(".review-name") : null;
+        trigger.setAttribute("role", "button");
+        trigger.setAttribute("tabindex", "0");
+        trigger.setAttribute("aria-label", nameEl
+          ? "Abrir vídeo da avaliação de " + nameEl.textContent.trim()
+          : "Abrir vídeo da avaliação");
+        trigger.addEventListener("click", function () { openLightbox(video, trigger); });
+        trigger.addEventListener("keydown", function (event) {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openLightbox(video, trigger);
+          }
+        });
+      });
+
+      if ("IntersectionObserver" in window) {
+        var loadObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { loadVideo(entry.target); loadObserver.unobserve(entry.target); }
+          });
+        }, { rootMargin: "500px 0px" });
+        var playObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            var video = entry.target;
+            if (entry.isIntersecting && entry.intersectionRatio >= 0.35) {
+              if (!reduced && (!lightbox || lightbox.hidden)) playMuted(video);
+            } else if (!video.paused) {
+              video.pause();
+              video.muted = true;
+            }
+          });
+        }, { threshold: [0, 0.35, 0.7] });
+        reviewVideos.forEach(function (video) {
+          loadObserver.observe(video);
+          playObserver.observe(video);
+        });
+      }
+    })();
+
+    if ("IntersectionObserver" in window) {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll(".reveal").forEach(function(el) { observer.observe(el); });
+    } else {
+      document.querySelectorAll(".reveal").forEach(function(el) { el.classList.add("visible"); });
+    }
+  </script>
+</body>
+</html>
